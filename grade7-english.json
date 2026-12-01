@@ -1,67 +1,1418 @@
 {
-  "name": "上海七年级英语",
+  "name": "七年级英语",
   "version": 2,
   "subject": "英语",
-  "level": "七年级",
+  "level": "七下下",
   "author": "WorkBuddy",
   "license": "CC BY 4.0",
-  "description": "面向上海七年级（初一）的英语专项题库，覆盖一般现在时、现在进行时、一般过去时、there be、比较级、情态动词、介词、词汇与情景交际，五种题型，52 题。",
+  "description": "上海七年级英语册（7B）专项题库，覆盖一般过去时、现在进行时、一般将来时、比较级、情态动词与情景交际，五种题型。",
   "items": [
-    {"type":"single","q":"I ___ from Shanghai.","a":["am","is","are","be"],"k":0,"difficulty":1,"tip":"主语 I 搭配 be 动词 am。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"My father ___ to work by bike every day.","a":["go","goes","going","went"],"k":1,"difficulty":2,"tip":"every day 表示习惯，用一般现在时；主语第三人称单数，动词加 -es。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"Look! The children ___ football on the playground.","a":["play","are playing","plays","played"],"k":1,"difficulty":2,"tip":"Look! 提示动作正在发生，用现在进行时 be + doing。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"There ___ some milk and two apples on the table.","a":["is","are","have","has"],"k":0,"difficulty":3,"tip":"there be 遵循就近原则，靠近的 some milk 不可数，用 is。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—___ do you go to school?  —By bus.","a":["How","What","Where","When"],"k":0,"difficulty":1,"tip":"回答是交通方式，用 How 提问。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"Tom is ___ than his brother.","a":["tall","taller","tallest","the tallest"],"k":1,"difficulty":2,"tip":"than 前用比较级 taller。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"This is ___ interesting book.","a":["a","an","the","/"],"k":1,"difficulty":1,"tip":"interesting 以元音音素开头，用 an；选项 / 表示不填。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"I usually get up ___ six o'clock.","a":["in","on","at","for"],"k":2,"difficulty":1,"tip":"具体时刻前用 at：at six o'clock。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—___ you like some tea?  —Yes, please.","a":["Would","Do","Are","Can"],"k":0,"difficulty":2,"tip":"Would you like…? 是礼貌地询问对方是否想要某物。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"We ___ speak English at English corner.","a":["often","are often","often are","is often"],"k":0,"difficulty":2,"tip":"频度副词 often 放在实义动词 speak 之前。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"There aren't ___ students in the classroom.","a":["some","any","much","a lot"],"k":1,"difficulty":2,"tip":"否定句中用 any；some 多用于肯定句。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"My mother is a nurse. She looks after ___ in a hospital.","a":["sick people","sick peoples","patient","people sick"],"k":0,"difficulty":2,"tip":"people 本身是复数，不加 -s；sick people 意为病人。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—How ___ is the Yangtze River?  —It's very long.","a":["long","old","much","many"],"k":0,"difficulty":1,"tip":"回答是长度，用 How long 提问。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"Shanghai is ___ the east of China.","a":["in","on","at","to"],"k":0,"difficulty":2,"tip":"表示在某一范围内部用 in：in the east of China。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"I'd like ___ a sandwich.","a":["have","to have","having","has"],"k":1,"difficulty":2,"tip":"would like to do sth. 想要做某事，后接不定式。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"I ___ to the Bund last Sunday.","a":["go","goes","went","will go"],"k":2,"difficulty":2,"tip":"last Sunday 表示过去，用一般过去时 went。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"We should ___ our hands before meals.","a":["wash","washes","washing","to wash"],"k":0,"difficulty":1,"tip":"情态动词 should 后接动词原形。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—Whose bag is this?  —It's ___.","a":["mine","my","me","I"],"k":0,"difficulty":2,"tip":"空格后没有名词，用名词性物主代词 mine。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"There are many ___ in the zoo.","a":["mouse","mouses","mice","mouces"],"k":2,"difficulty":2,"tip":"mouse 的复数是不规则形式 mice。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"It's ___ today. Let's go swimming.","a":["sun","sunny","rain","rainy"],"k":1,"difficulty":1,"tip":"be 动词后描述天气用形容词 sunny；go swimming 对应晴天。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—Can you swim?  —Yes, I ___.","a":["can","can't","do","am"],"k":0,"difficulty":1,"tip":"情态动词 can 提问，肯定回答用 Yes, I can.","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"Don't ___ in the classroom.","a":["run","runs","running","to run"],"k":0,"difficulty":1,"tip":"否定祈使句 Don't 后接动词原形。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"My favourite food ___ dumplings.","a":["is","are","am","be"],"k":0,"difficulty":2,"tip":"主语 food 不可数，视为单数，用 is；favourite 是英式拼写。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"The students are talking ___ their holiday plans.","a":["about","with","to","for"],"k":0,"difficulty":2,"tip":"talk about sth. 谈论某事。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"single","q":"—What does your father do?  —___","a":["He is a doctor.","He is fine.","He is tall.","He likes reading."],"k":0,"difficulty":2,"tip":"What does…do? 询问职业，回答职业名称。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
+    {
+      "type": "single",
+      "q": "I ___ to the zoo with my family last Sunday.",
+      "a": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "last Sunday 表过去，用一般过去时 went。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Where ___ you yesterday?  —I was at home.",
+      "a": [
+        "were",
+        "was",
+        "are",
+        "is"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "主语 you 的过去式用 were。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "She ___ a new dress yesterday.",
+      "a": [
+        "bought",
+        "buy",
+        "buys",
+        "buying"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "yesterday 表过去，buy 的过去式是 bought。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "They ___ not go to school last Saturday.",
+      "a": [
+        "did",
+        "do",
+        "does",
+        "are"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "一般过去时否定用 didn't = did not。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—___ did you go last weekend?  —I went to the park.",
+      "a": [
+        "Where",
+        "What",
+        "When",
+        "Who"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "回答是地点，用 Where 提问。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I ___ my homework last night.",
+      "a": [
+        "did",
+        "do",
+        "does",
+        "doing"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "last night 表过去，do 的过去式是 did。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "We ___ very happy at the party yesterday.",
+      "a": [
+        "were",
+        "was",
+        "are",
+        "is"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "复数主语 we 的过去式用 were。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "He ___ TV last night.",
+      "a": [
+        "watched",
+        "watch",
+        "watches",
+        "watching"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "watch 的过去式加 -ed。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Listen! Someone ___ in the room.",
+      "a": [
+        "is singing",
+        "sings",
+        "sang",
+        "sing"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "Listen! 提示正在发生，用现在进行时。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—What ___ you ___ now?  —I'm reading.",
+      "a": [
+        "are, doing",
+        "do, do",
+        "did, do",
+        "are, do"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "now 表现在进行时 are doing。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I ___ visit my grandparents tomorrow.",
+      "a": [
+        "will",
+        "did",
+        "was",
+        "am"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "tomorrow 表将来，用 will + 动词原形。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—What will you do this weekend?  —I ___ play football.",
+      "a": [
+        "will",
+        "do",
+        "did",
+        "was"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "回答将来时用 will。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "This book is ___ than that one.",
+      "a": [
+        "more interesting",
+        "interesting",
+        "most interesting",
+        "the most interesting"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "than 前用比较级，多音节形容词用 more。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "This pencil is ___ than that one.",
+      "a": [
+        "shorter",
+        "short",
+        "shortest",
+        "the shortest"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "两者比较用比较级 shorter。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My bag is ___ than yours.",
+      "a": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "the heaviest"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "heavy 的比较级变 y 为 i 加 er。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Which is ___, the sun or the moon?",
+      "a": [
+        "bigger",
+        "big",
+        "biggest",
+        "the biggest"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "两者比较用比较级。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "You ___ eat too much candy. It's bad for your teeth.",
+      "a": [
+        "shouldn't",
+        "should",
+        "can",
+        "may"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "不应该吃太多糖，用 shouldn't。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—___ I open the window?  —Yes, please.",
+      "a": [
+        "May",
+        "Must",
+        "Need",
+        "Should"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "请求许可用 May I...?。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "We ___ keep quiet in the reading room.",
+      "a": [
+        "must",
+        "may",
+        "can",
+        "need"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "阅览室必须安静，用 must。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—What's the weather like today?  —It's ___.",
+      "a": [
+        "rainy",
+        "rain",
+        "raining day",
+        "rained"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "描述天气用形容词 rainy。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I want to be a ___ because I like helping sick people.",
+      "a": [
+        "doctor",
+        "teacher",
+        "driver",
+        "cook"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "帮助病人的是医生 doctor。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—How do you go to school?  —___ foot.",
+      "a": [
+        "On",
+        "By",
+        "In",
+        "With"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "步行用 on foot。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Please ___ your hands before meals.",
+      "a": [
+        "wash",
+        "washes",
+        "washing",
+        "washed"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "祈使句用动词原形。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My favourite ___ is spring. It's warm.",
+      "a": [
+        "season",
+        "subject",
+        "food",
+        "sport"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "春天是季节 season。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There are four ___ in a year.",
+      "a": [
+        "seasons",
+        "season",
+        "seasones",
+        "a season"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "season 的复数加 -s。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Whose pencil is this?  —It's ___ .",
+      "a": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "空格后无名词，用名词性物主代词 mine。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "It's time ___ lunch.",
+      "a": [
+        "for",
+        "to",
+        "at",
+        "in"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "It's time for + 名词。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I usually have lunch ___ noon.",
+      "a": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "at noon 在中午。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The students are ___ a picnic in the park.",
+      "a": [
+        "having",
+        "have",
+        "has",
+        "had"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "现在进行时 are having。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are outdoor activities?",
+      "a": [
+        " hiking",
+        "swimming",
+        "camping",
+        "watching TV"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 2,
+      "tip": "watching TV 是室内活动。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "multiple",
+      "q": "Which words describe seasons?",
+      "a": [
+        "spring",
+        "summer",
+        "autumn",
+        "Monday"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 1,
+      "tip": "Monday 是星期，不是季节。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "boolean",
+      "q": "“I went to the park yesterday.” 使用了一般过去时。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "went 是 go 的过去式。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“He is tall than me.” 这个句子语法正确。",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "than 前应该用比较级 taller。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "on foot 表示「步行」。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "on foot 是步行的固定搭配。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "text",
+      "q": "用所给词的适当形式填空：I ___ (go) to the zoo last Sunday.",
+      "answers": [
+        "went"
+      ],
+      "difficulty": 2,
+      "tip": "last Sunday 表过去，用 went。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "写出 heavy 的比较级：____",
+      "answers": [
+        "heavier"
+      ],
+      "difficulty": 3,
+      "tip": "heavy 变 y 为 i 加 er。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "填介词：I go to school ___ foot.",
+      "answers": [
+        "on"
+      ],
+      "difficulty": 2,
+      "tip": "步行是 on foot。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "用所给词适当形式填空：Look! They ___ (play) football.",
+      "answers": [
+        "are playing"
+      ],
+      "difficulty": 2,
+      "tip": "Look! 提示现在进行时。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "「昨天」的英文是____。",
+      "answers": [
+        "yesterday"
+      ],
+      "difficulty": 1,
+      "tip": "昨天是 yesterday。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "填介词：It's time ___ school.",
+      "answers": [
+        "for"
+      ],
+      "difficulty": 1,
+      "tip": "It's time for + 名词。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "subjective",
+      "q": "翻译：我昨天去了公园。",
+      "modelAnswer": "I went to the park yesterday.",
+      "rubric": "went 正确 40 分，地点正确 30 分，时间状语正确 30 分。",
+      "difficulty": 2,
+      "tip": "last/yesterday 表过去用 went。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "subjective",
+      "q": "翻译：这个书包比那个重。",
+      "modelAnswer": "This bag is heavier than that one.",
+      "rubric": "比较级 heavier 40 分，than 结构 40 分，句子通顺 20 分。",
+      "difficulty": 3,
+      "tip": "heavy 的比较级是 heavier。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "subjective",
+      "q": "用英语写 3 句话，介绍你上周末做了什么。",
+      "modelAnswer": "I went to the park last Saturday. I played football with my friends. I was very happy.",
+      "rubric": "句子数量 30 分，过去时使用正确 40 分，内容通顺 30 分。",
+      "difficulty": 3,
+      "tip": "用一般过去时描述已发生的事。",
+      "subject": "英语",
+      "level": "七下",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "single",
+      "q": "___ am a student. My name is Lily.",
+      "a": [
+        "I",
+        "He",
+        "She",
+        "They"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主语 I 用 be 动词 am。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "This is my friend. ___ name is Tom.",
+      "a": [
+        "His",
+        "He",
+        "Him",
+        "Hiss"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "修饰名词 name 用形容词性物主代词 his。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Are you from Beijing?  —Yes, ___ am.",
+      "a": [
+        "I",
+        "you",
+        "he",
+        "we"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "自问自答用 I am。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My parents ___ teachers.",
+      "a": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "复数主语 parents 用 are。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—What's your name?  —___ name is Wang Ming.",
+      "a": [
+        "My",
+        "Me",
+        "I",
+        "Mine"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "修饰名词用形容词性物主代词 my。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "She ___ my sister. We ___ in the same class.",
+      "a": [
+        "is, are",
+        "are, is",
+        "am, are",
+        "is, am"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "she 用 is，we 用 are。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "He ___ football every afternoon.",
+      "a": [
+        "plays",
+        "play",
+        "playing",
+        "played"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "第三人称单数一般现在时动词加 -s。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My sister ___ TV after dinner.",
+      "a": [
+        "watches",
+        "watch",
+        "watching",
+        "watched"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "watch 以 ch 结尾，三单加 -es。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "They ___ to school by bike every day.",
+      "a": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "复数主语用动词原形 go。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—___ you like apples?  —Yes, I do.",
+      "a": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主语 you 的一般疑问句用 Do 开头。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—___ your brother like bananas?  —No, he doesn't.",
+      "a": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "第三人称单数的一般疑问句用 Does。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I ___ not like coffee.",
+      "a": [
+        "do",
+        "does",
+        "am",
+        "is"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主语 I 的否定用 don't = do not。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The sun ___ in the east.",
+      "a": [
+        "rises",
+        "rise",
+        "rising",
+        "rose"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "客观事实用一般现在时，主语三单加 -s。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There are three ___ on the desk.",
+      "a": [
+        "books",
+        "book",
+        "bookes",
+        "book's"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "book 的复数直接加 -s。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I have two ___ .",
+      "a": [
+        "boxes",
+        "boxs",
+        "box",
+        "boxies"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "box 以 x 结尾，复数加 -es。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There are many ___ in the park.",
+      "a": [
+        "children",
+        "childs",
+        "child",
+        "childrens"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "child 的复数是不规则形式 children。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My mother buys five ___ .",
+      "a": [
+        "tomatoes",
+        "tomatos",
+        "tomato",
+        "tomatoies"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "tomato 的复数加 -es。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The ___ are white.",
+      "a": [
+        "sheep",
+        "sheeps",
+        "sheepes",
+        "a sheep"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "sheep 单复数同形。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There ___ a pen and two books on the desk.",
+      "a": [
+        "is",
+        "are",
+        "have",
+        "has"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "there be 就近原则，靠近的 a pen 是单数用 is。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There ___ some water in the glass.",
+      "a": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "water 不可数，用 is。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "___ there any students in the classroom?",
+      "a": [
+        "Are",
+        "Is",
+        "Do",
+        "Does"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "students 是复数，一般疑问句用 Are there。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I get up ___ six o'clock every morning.",
+      "a": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "具体时刻前用 at。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "We go to school ___ Monday ___ Friday.",
+      "a": [
+        "from, to",
+        "in, and",
+        "at, to",
+        "on, at"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "from...to... 表示从……到……。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "There is a picture ___ the wall.",
+      "a": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "图画挂在墙上用 on。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The book is ___ the bag.",
+      "a": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "书在书包里用 in。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I have ___ apple and ___ banana.",
+      "a": [
+        "an, a",
+        "a, an",
+        "an, an",
+        "a, a"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "apple 元音音素开头用 an，banana 辅音用 a。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "___ I help you?  —Yes, please.",
+      "a": [
+        "Can",
+        "Do",
+        "Are",
+        "Will"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主动提供帮助用 Can I help you?。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "You ___ be quiet in the library.",
+      "a": [
+        "must",
+        "can",
+        "may",
+        "need"
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "图书馆必须安静，用 must。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—How are you?  —I'm ___, thank you.",
+      "a": [
+        "fine",
+        "five",
+        "find",
+        "far"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "问候应答 I'm fine。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Which word means “跑步”？",
+      "a": [
+        "run",
+        "walk",
+        "jump",
+        "swim"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "run 是跑，walk 走，jump 跳，swim 游泳。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Which word means “早上”？",
+      "a": [
+        "morning",
+        "afternoon",
+        "evening",
+        "night"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "morning 早上。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "选出不同类的一项。",
+      "a": [
+        "apple",
+        "banana",
+        "carrot",
+        "pear"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "carrot 是蔬菜，其余是水果。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "multiple",
+      "q": "Which of these are subjects at school?",
+      "a": [
+        " Maths",
+        "English",
+        "Music",
+        "hamburger"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 2,
+      "tip": "hamburger 是食物，不是学科。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "multiple",
+      "q": "Which words describe family members?",
+      "a": [
+        "father",
+        "mother",
+        "sister",
+        "teacher"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "difficulty": 1,
+      "tip": "teacher 是职业，不是家庭成员。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "boolean",
+      "q": "“I am fine, thank you.” 是问候语「我很好，谢谢」的正确表达。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "这是常用的问候应答。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "He are my brother. 这个句子语法正确。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "he 是第三人称单数，be 动词应该用 is。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "box 的复数是 boxs。",
+      "k": 1,
+      "difficulty": 2,
+      "tip": "box 以 x 结尾，复数是 boxes。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "text",
+      "q": "用 be 动词填空：She ___ my sister.",
+      "answers": [
+        "is"
+      ],
+      "difficulty": 1,
+      "tip": "she 用 is。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "写出 child 的复数形式：____",
+      "answers": [
+        "children"
+      ],
+      "difficulty": 2,
+      "tip": "child 的复数是不规则形式 children。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "填介词：I go to school ___ bike.",
+      "answers": [
+        "by"
+      ],
+      "difficulty": 1,
+      "tip": "by + 交通工具表示乘坐方式。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "用所给词适当形式填空：He ___ (play) football every day.",
+      "answers": [
+        "plays"
+      ],
+      "difficulty": 2,
+      "tip": "第三人称单数一般现在时加 -s。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "「早上好」的英文是____。",
+      "answers": [
+        "good morning",
+        "Good morning"
+      ],
+      "difficulty": 1,
+      "tip": "早上好是 good morning。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "填冠词：This is ___ orange.",
+      "answers": [
+        "an"
+      ],
+      "difficulty": 2,
+      "tip": "orange 元音音素开头用 an。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语",
+      "language": "en-GB"
+    },
+    {
+      "type": "subjective",
+      "q": "翻译：我是一名学生。",
+      "modelAnswer": "I am a student.",
+      "rubric": "be 动词正确 50 分，句子完整、大小写正确 50 分。",
+      "difficulty": 2,
+      "tip": "I am a student. 注意首字母大写。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "subjective",
+      "q": "用英语写 2 句话介绍你自己（名字、年龄）。",
+      "modelAnswer": "My name is Lily. I am twelve years old.",
+      "rubric": "句子数量正确 30 分，语法正确 40 分，内容通顺 30 分。",
+      "difficulty": 2,
+      "tip": "可用 My name is... / I am... 句型。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    },
+    {
+      "type": "subjective",
+      "q": "翻译：我每天骑自行车去上学。",
+      "modelAnswer": "I go to school by bike every day.",
+      "rubric": "go to school 正确 30 分，by bike 正确 40 分，语序通顺 30 分。",
+      "difficulty": 3,
+      "tip": "by bike 表示骑自行车。",
+      "subject": "英语",
+      "level": "七上",
+      "bank": "七年级英语"
+    }
 
-    {"type":"multiple","q":"Which of these words are animals?","a":["tiger","panda","flower","elephant","tree"],"correctIndices":[0,1,3],"difficulty":1,"tip":"flower 和 tree 是植物，其余是动物。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"multiple","q":"Which of these nouns are countable?","a":["apple","milk","book","water","orange"],"correctIndices":[0,2,4],"difficulty":2,"tip":"milk 和 water 是不可数名词；apple、book、orange 可数。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"multiple","q":"Which sentences are grammatically correct?","a":["He is a student.","She go to school.","They are happy.","I am fine."],"correctIndices":[0,2,3],"difficulty":2,"tip":"She 是第三人称单数，应为 She goes to school.","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"multiple","q":"Which words describe weather?","a":["sunny","rainy","windy","friendly","cloudy"],"correctIndices":[0,1,2,4],"difficulty":1,"tip":"friendly 描述人的性格，不是天气。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"multiple","q":"Which habits help us keep healthy?","a":["eat more vegetables","do sports every day","stay up late","drink enough water","wash hands before meals"],"correctIndices":[0,1,3,4],"difficulty":2,"tip":"stay up late 熬夜不利于健康。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
 
-    {"type":"boolean","q":"句子 I am go to school. 是正确的英语句子。","k":1,"difficulty":2,"tip":"be 动词 am 后不能直接接动词原形 go，应为 I go to school. 或 I am going to school.","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"boolean","q":"在 There are some apples on the table. 中，apples 是复数形式。","k":0,"difficulty":1,"tip":"apples 由 apple 加 -s 构成复数。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"boolean","q":"在 He is taller than me. 中，taller 是比较级。","k":0,"difficulty":2,"tip":"than 是比较级的标志词。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"boolean","q":"How old are you? 用来询问对方的年龄。","k":0,"difficulty":1,"tip":"How old 询问年龄。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"boolean","q":"Shanghai is in the west of China.","k":1,"difficulty":2,"tip":"上海在中国的东部，应为 in the east of China。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"boolean","q":"Would you like some…? 用来礼貌地询问对方是否想要某物。","k":0,"difficulty":2,"tip":"这是常用礼貌用语，肯定回答常用 Yes, please.","subject":"英语","level":"七年级","bank":"上海七年级英语"},
 
-    {"type":"text","q":"「对不起」用英语怎么说？","answers":["sorry","I'm sorry","im sorry"],"difficulty":1,"tip":"道歉常用 Sorry. 或 I'm sorry.","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"用 be 动词的适当形式填空：I ___ a student.","answers":["am"],"difficulty":1,"tip":"主语 I 用 am。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"用所给动词的适当形式填空：She ___ (like) reading.","answers":["likes"],"difficulty":2,"tip":"主语 She 是第三人称单数，一般现在时动词加 -s。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"用 be 动词的适当形式填空：There ___ (be) a book on the desk.","answers":["is"],"difficulty":2,"tip":"a book 是单数，用 is。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"写出 apple 的复数形式。","answers":["apples"],"difficulty":1,"tip":"一般名词直接加 -s。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"「大象」的英文单词是____。","answers":["elephant"],"difficulty":1,"tip":"elephant 大象。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"「图书馆」的英文单词是____。","answers":["library"],"difficulty":2,"tip":"library 图书馆，注意拼写 l-i-b-r-a-r-y。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"填介词：I go to school ___ bus.","answers":["by"],"difficulty":2,"tip":"by + 交通工具，表示乘坐方式。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"用所给词的适当形式填空：He is ___ (tall) than his brother.","answers":["taller"],"difficulty":2,"tip":"than 前用比较级，tall 加 -er。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"填空：Shanghai is in the ___ of China.（东部的）","answers":["east"],"difficulty":2,"tip":"in the east of China 在中国东部。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-    {"type":"text","q":"补全对话：—What's the weather like?  —It's ___（晴朗的）.","answers":["sunny"],"difficulty":2,"tip":"描述天气用形容词 sunny。","subject":"英语","level":"七年级","bank":"上海七年级英语","language":"en-GB"},
-
-    {"type":"subjective","q":"把句子「我每天乘公交车去上学」翻译成英文。","modelAnswer":"I go to school by bus every day.","rubric":"动词短语 go to school 正确 30 分，交通方式 by bus 正确 30 分，时间状语 every day 及语序正确 40 分。","difficulty":2,"tip":"注意时间状语 every day 通常放在句末。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"subjective","q":"把句子「上海是中国东部的一座大城市」翻译成英文。","modelAnswer":"Shanghai is a big city in the east of China.","rubric":"a big city 表达正确 40 分，in the east of China 表达正确 40 分，句子完整、大小写正确 20 分。","difficulty":3,"tip":"地点状语 in the east of China 放在句末。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"subjective","q":"用英语写 2–3 句话介绍你的家庭（成员、职业或爱好）。","modelAnswer":"There are three people in my family. My father is a doctor. My mother likes reading. I love my family.","rubric":"句子数量与内容符合要求 40 分，语法与拼写基本正确 40 分，表达通顺 20 分。","difficulty":2,"tip":"可用 There are… / My father is… / …likes… 等已学句型。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"subjective","q":"以 My favourite season 为题，用英语写 3 句话，说明喜欢的季节和原因。","modelAnswer":"My favourite season is spring. It is warm and sunny. I can fly kites in the park.","rubric":"点明季节 30 分，给出天气或景色等理由 40 分，语句通顺、语法基本正确 30 分。","difficulty":3,"tip":"可用 It is… / I can… 句型说明原因。","subject":"英语","level":"七年级","bank":"上海七年级英语"},
-    {"type":"subjective","q":"你想邀请同学周日一起去看电影，用英语写两句话。","modelAnswer":"Would you like to see a film with me this Sunday? Let's meet at the cinema at three o'clock.","rubric":"邀请表达得体 50 分，时间地点等信息完整、语法正确 50 分。","difficulty":3,"tip":"可用 Would you like to…? 发出邀请，用 Let's… 约定。","subject":"英语","level":"七年级","bank":"上海七年级英语"}
   ]
 }
