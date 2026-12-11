@@ -6,16 +6,16 @@
       "name": "七年级英语",
       "subject": "英语",
       "level": "七年级上&下",
-      "count": 89,
+      "count": 164,
       "author": "WorkBuddy",
       "license": "CC BY 4.0",
-      "description": "上海七年级英语题库，一个文件内用 level 区分七上 46 题、七下 43 题，五种题型。",
+      "description": "上海七年级英语题库，一个文件内用 level 区分七上、七下，共 164 题，五种题型。",
       "file": "grade7-english.json",
       "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/grade7-english.json",
-      "sha256": "7c5c68e5b72e040e192d8353d23f41fc9ba9a0fcb9697dcf0a2ee34ab6e5fbed"
+      "sha256": "99a4330ae0a1d827f42ad33bc431aece7970250e4af82c59f0d0da82ec240d7a"
     },
     {
-      "name": "英语",
+      "name": "英语混合",
       "subject": "英语",
       "level": "七年级混合",
       "count": 52,
