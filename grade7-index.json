@@ -12,7 +12,7 @@
       "description": "上海七年级英语题库，一个文件内用 level 区分七上、七下，共 164 题，五种题型。",
       "file": "grade7-english.json",
       "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/grade7-english.json",
-      "sha256": "99a4330ae0a1d827f42ad33bc431aece7970250e4af82c59f0d0da82ec240d7a"
+      "sha256": "bf1da82186a7eaaf9452cd9553ba2d6f94f76033a802454f133c6e73337ad906"
     },
     {
       "name": "英语混合",
