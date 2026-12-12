@@ -5,14 +5,14 @@
     {
       "name": "七年级英语",
       "subject": "英语",
-      "level": "七年级上&下",
-      "count": 164,
+      "level": "七上",
+      "count": 162,
       "author": "WorkBuddy",
       "license": "CC BY 4.0",
-      "description": "上海七年级英语题库，一个文件内用 level 区分七上、七下，共 164 题，五种题型。",
+      "description": "上海七年级上学期英语精选提优题库，对标沪教版新教材与上海各区期中真题难度，涵盖核心语法、动词时态与非谓语、词形变化与书面表达，共 162 题，五种题型，逐题附解析。",
       "file": "grade7-english.json",
       "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/grade7-english.json",
-      "sha256": "bf1da82186a7eaaf9452cd9553ba2d6f94f76033a802454f133c6e73337ad906"
+      "sha256": "ee096f3711bd0ee63a6f3f0f9dbf4a7676036c4a3f81c2ec33905b6d835fc844"
     },
     {
       "name": "英语混合",
@@ -82,9 +82,21 @@
       "author": "WorkBuddy",
       "license": "CC BY 4.0",
       "description": "根据中考英语语法真题图片整理的专项训练，覆盖形容词比较级最高级、现在完成时、情态动词、感叹句四大专项，单选题，逐题附解析。",
-      "file": "zhongkao-english-grammar.json",
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/zhongkao-english-grammar.json",
-      "sha256": "9eee52f015e99b83cc1d87871853c1f94b49c13e703864486bbf59cd8f99bd94"
+      "file": "english-grammar.json",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/english-grammar.json",
+      "sha256": "0414830bc1b50f3eaa86615788cb36907b8a71ea5454b53a3faa5dfc1205bdc6"
+    },
+    {
+      "name": "中考英语词形变化专项",
+      "subject": "英语",
+      "level": "初中",
+      "count": 500,
+      "author": "WorkBuddy",
+      "license": "CC BY 4.0",
+      "description": "根据《初中英语词形变化500题每日一练》整理的词性转换专项训练，用括号内所给词的适当形式填空，共 500 题，逐题附解析；多空题答案之间用逗号或空格隔开。",
+      "file": "english-word-formation.json",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/english-word-formation.json",
+      "sha256": "871d421f071a222386845527fc557db1b1391e72b2f6d512b64f83c7a9b4cdaa"
     }
   ]
 }

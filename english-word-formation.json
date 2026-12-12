@@ -1,0 +1,6530 @@
+{
+  "name": "中考英语词形变化专项训练",
+  "version": 1,
+  "subject": "英语",
+  "level": "初中",
+  "author": "WorkBuddy",
+  "license": "CC BY 4.0",
+  "description": "根据《初中英语词形变化500题每日一练》整理的词性转换专项训练，用括号内所给词的适当形式填空，共 500 题，逐题附解析；多空题答案之间用逗号或空格隔开。",
+  "items": [
+    {
+      "type": "text",
+      "q": "Amy makes fewer mistakes than Peter. She does her homework _____ (careful).",
+      "answers": [
+        "more carefully"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰动词；与 than 比较用比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "John is _____ (luck) enough to miss the first train.",
+      "answers": [
+        "unlucky"
+      ],
+      "difficulty": 2,
+      "tip": "错过火车是不走运，加否定前缀 un-",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The guide said that much attention must _____ (pay) to these details.",
+      "answers": [
+        "be paid"
+      ],
+      "difficulty": 2,
+      "tip": "情态动词的被动：must be done",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My friend told me that he wasn't used to _____ (travel) by plane and he used to _____ (feel) sick a lot.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "travelling, feel",
+        "traveling, feel"
+      ],
+      "difficulty": 3,
+      "tip": "be used to doing；used to do",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Thank you for _____ me to the party, I'm grateful to you for your _____ (invite).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "inviting, invitation"
+      ],
+      "difficulty": 3,
+      "tip": "介词后接 doing；形容词性物主代词后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "By the time he was 12, he _____ (teach) himself French.",
+      "answers": [
+        "had taught"
+      ],
+      "difficulty": 2,
+      "tip": "by the time + 过去时，主句用过去完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He watched the result of the test and then _____ (draw) a conclusion.",
+      "answers": [
+        "drew"
+      ],
+      "difficulty": 2,
+      "tip": "and then 并列，用一般过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "So far, we _____ (hold) twelve sports meetings.",
+      "answers": [
+        "have held"
+      ],
+      "difficulty": 2,
+      "tip": "so far 是现在完成时标志",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This camera doesn't belong to _____ (he), it's _____ (I).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "him, mine"
+      ],
+      "difficulty": 3,
+      "tip": "介词后用宾格；系动词后用名词性物主代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This car costs too much. Don't you have something _____ (cheap)?",
+      "answers": [
+        "cheaper"
+      ],
+      "difficulty": 2,
+      "tip": "形容词后置修饰 something，且有比较意味",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many tigers are in _____ now, we should try our best to protect these _____ (danger) animals.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "danger, endangered"
+      ],
+      "difficulty": 3,
+      "tip": "in danger 处于危险中；endangered 濒危的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The beautiful attraction is always full of _____ (tour) every year.",
+      "answers": [
+        "tourists"
+      ],
+      "difficulty": 2,
+      "tip": "游客，可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He had to drive slowly in such a _____ (fog) day.",
+      "answers": [
+        "foggy"
+      ],
+      "difficulty": 2,
+      "tip": "名词变形容词，修饰 day",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There are some things that you can't change, like your _____ (high).",
+      "answers": [
+        "height"
+      ],
+      "difficulty": 2,
+      "tip": "形容词 high 的名词形式",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jim, _____ (not swim) here. It's dangerous.",
+      "answers": [
+        "don't swim",
+        "do not swim"
+      ],
+      "difficulty": 2,
+      "tip": "否定祈使句：Don't + 动词原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you know when the novel _____ (write)?",
+      "answers": [
+        "was written"
+      ],
+      "difficulty": 2,
+      "tip": "小说被写，用被动；宾语从句时间为过去",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In her _____ (thirty), she had a second child.",
+      "answers": [
+        "thirties"
+      ],
+      "difficulty": 2,
+      "tip": "in one's thirties 在某人三十多岁时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The film was so boring that many of them felt _____ (sleep).",
+      "answers": [
+        "asleep"
+      ],
+      "difficulty": 2,
+      "tip": "feel asleep 感到困倦",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "—What do you think of the colour of my new car? —Sorry, but what did you say? I _____ (think) about something else.",
+      "answers": [
+        "was thinking"
+      ],
+      "difficulty": 2,
+      "tip": "说话时刻之前正在做某事，过去进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ (arrive) of the singer made the fans excited.",
+      "answers": [
+        "arrival"
+      ],
+      "difficulty": 2,
+      "tip": "动词变名词，the 后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Thanks for your _____ advice. It's a great _____ (value) for me.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "valuable, value"
+      ],
+      "difficulty": 3,
+      "tip": "修饰名词用形容词；a great 后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mr Smith prefers walking to _____ (run) because he is a bit colder.",
+      "answers": [
+        "running"
+      ],
+      "difficulty": 2,
+      "tip": "prefer doing to doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ (stop) him from smoking. It will be bad for his health.",
+      "answers": [
+        "Stop"
+      ],
+      "difficulty": 2,
+      "tip": "祈使句用动词原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Peter was so careless that he _____ (knock) over the books on the shelf.",
+      "answers": [
+        "knocked"
+      ],
+      "difficulty": 2,
+      "tip": "与 was 并列，一般过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jingjiang _____ (achieve) great success in her city construction over the years.",
+      "answers": [
+        "has achieved"
+      ],
+      "difficulty": 2,
+      "tip": "over the years 现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jim is active in sports. He's _____ (strong) of all in his class.",
+      "answers": [
+        "the strongest"
+      ],
+      "difficulty": 2,
+      "tip": "of all 用最高级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Which city has _____ (little) polluted air, Simon, Taizhou or Yangzhou?",
+      "answers": [
+        "less"
+      ],
+      "difficulty": 2,
+      "tip": "两者比较用比较级；little 的比较级 less",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Lily and I are good friends and we keep our secrets to _____ (we).",
+      "answers": [
+        "ourselves"
+      ],
+      "difficulty": 2,
+      "tip": "keep sth. to oneself；反身代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In several years, a new bridge _____ (build) over the river.",
+      "answers": [
+        "will be built"
+      ],
+      "difficulty": 2,
+      "tip": "in several years 将来时，桥被建，用被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "When we arrived, Alice was sitting _____ (comfortable) in an arm chair.",
+      "answers": [
+        "comfortably"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 sitting",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My grandfather told me there _____ (be) millions of stars in the sky.",
+      "answers": [
+        "are",
+        "were"
+      ],
+      "difficulty": 2,
+      "tip": "客观事实可用一般现在时，也可随主句用过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I don't know when my father _____. When he _____ (return), I'll let you know as soon as possible.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "will return, returns"
+      ],
+      "difficulty": 3,
+      "tip": "宾语从句用将来时；时间状语从句主将从现",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We know that the _____ (29) Olympic Games in Beijing last year is one of _____ (success) games in history.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "twenty-ninth, the most successful"
+      ],
+      "difficulty": 3,
+      "tip": "序数词；one of + 最高级 + 复数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "These poor children should _____ (look) after well.",
+      "answers": [
+        "be looked"
+      ],
+      "difficulty": 2,
+      "tip": "情态动词被动：should be done",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You will be _____ (welcome) if you speak loudly in the reading room.",
+      "answers": [
+        "unwelcome"
+      ],
+      "difficulty": 2,
+      "tip": "大声说话不受欢迎，加否定前缀 un-",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Andy _____ (argue) with his sister when we came in.",
+      "answers": [
+        "was arguing"
+      ],
+      "difficulty": 2,
+      "tip": "when 引导的过去时间点，用过去进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jim's brother likes running. He _____ often _____ (see) to run in the playground.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "is, seen"
+      ],
+      "difficulty": 3,
+      "tip": "be seen to do，主动语态变被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I won't go to the party unless I _____ (invite).",
+      "answers": [
+        "am invited"
+      ],
+      "difficulty": 2,
+      "tip": "unless 条件句，主将从现；我被邀请，用被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "His father died last week, his home was full of _____ (happy).",
+      "answers": [
+        "unhappiness"
+      ],
+      "difficulty": 2,
+      "tip": "父亲去世，家里充满不幸福；名词加否定前缀",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What can _____ (do) to help the disabled people?",
+      "answers": [
+        "be done"
+      ],
+      "difficulty": 2,
+      "tip": "情态动词被动：can be done",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Tomorrow I will have my computer _____ (repair).",
+      "answers": [
+        "repaired"
+      ],
+      "difficulty": 2,
+      "tip": "have sth. done",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He often reminds us _____ (pay) attention to our study.",
+      "answers": [
+        "to pay"
+      ],
+      "difficulty": 2,
+      "tip": "remind sb. to do sth.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Eating too much makes you _____ (health).",
+      "answers": [
+        "unhealthy"
+      ],
+      "difficulty": 2,
+      "tip": "make sb. + 形容词；吃多了不健康",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Would you please _____ (make) room for the old man?",
+      "answers": [
+        "make"
+      ],
+      "difficulty": 2,
+      "tip": "Would you please + 动词原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What is the _____ (long) of this road? 12 metres long.",
+      "answers": [
+        "length"
+      ],
+      "difficulty": 2,
+      "tip": "形容词变名词，the 后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How do you like the football match yesterday? I think it is _____ (excite) match I've ever watched.",
+      "answers": [
+        "the most exciting"
+      ],
+      "difficulty": 2,
+      "tip": "I've ever watched 表范围，用最高级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "At the beginning of the _____ (twenty) century, China began to become a _____ (develop) country.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "twentieth, developing"
+      ],
+      "difficulty": 3,
+      "tip": "序数词；发展中国家 developing country",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Tom is _____ (energy) enough to be the chairperson of the class.",
+      "answers": [
+        "energetic"
+      ],
+      "difficulty": 2,
+      "tip": "形容词，用于 be + adj. + enough",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The film _____ (be) on for 5 minutes when he got to the cinema.",
+      "answers": [
+        "had been"
+      ],
+      "difficulty": 2,
+      "tip": "when 从句是过去，主句是之前已持续的动作",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ (luck), his golden watch was found finally in the sitting room.",
+      "answers": [
+        "Luckily"
+      ],
+      "difficulty": 2,
+      "tip": "副词作状语修饰整句",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It is raining hard outside. You'd better _____ (not walk) there.",
+      "answers": [
+        "not walk"
+      ],
+      "difficulty": 2,
+      "tip": "had better not do",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The play _____ (it) was not interesting, but the actors performed quite well.",
+      "answers": [
+        "itself"
+      ],
+      "difficulty": 2,
+      "tip": "反身代词作同位语，强调 play 本身",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Seven _____ (nine) of the students are living a happy life now.",
+      "answers": [
+        "ninths"
+      ],
+      "difficulty": 2,
+      "tip": "分数：分子基数词，分母序数词，分子大于一时分母加 s",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Not only Kate but also Lucy and I _____ (be) fond of singing in the past.",
+      "answers": [
+        "were"
+      ],
+      "difficulty": 2,
+      "tip": "就近原则，主语 I，过去时 were",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In the last three years, there _____ (be) great changes in my hometown.",
+      "answers": [
+        "have been"
+      ],
+      "difficulty": 2,
+      "tip": "in the last three years 现在完成时；changes 复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "English isn't easy, so we have to make _____ (we) keep working on it.",
+      "answers": [
+        "ourselves"
+      ],
+      "difficulty": 2,
+      "tip": "make oneself do；反身代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The teacher asked Tom how soon he _____ (leave) for Nanjing.",
+      "answers": [
+        "would leave"
+      ],
+      "difficulty": 2,
+      "tip": "宾语从句主句过去时，从句用过去将来时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Li Ming jumped _____ (far) in our school sports meeting.",
+      "answers": [
+        "farthest"
+      ],
+      "difficulty": 2,
+      "tip": "运动会上跳得最远，最高级作副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The PE class is so _____ (life) that all of us like it very much.",
+      "answers": [
+        "lively"
+      ],
+      "difficulty": 2,
+      "tip": "名词变形容词：life → lively",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They are all _____ (support) of the film.",
+      "answers": [
+        "supporters"
+      ],
+      "difficulty": 2,
+      "tip": "他们都是支持者，可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The old man was found _____ (die) in the bedroom the next day.",
+      "answers": [
+        "dead"
+      ],
+      "difficulty": 2,
+      "tip": "be found + 形容词，已经死去用 dead",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I feel that it's much _____ (enjoy) to travel by train than by coach.",
+      "answers": [
+        "more enjoyable"
+      ],
+      "difficulty": 2,
+      "tip": "much 修饰比较级；形容词 enjoyable",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ (through) her acting years, she acted in many famous films.",
+      "answers": [
+        "Throughout"
+      ],
+      "difficulty": 2,
+      "tip": "throughout 贯穿整个",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "By the day before yesterday, he _____ (write) to him twice.",
+      "answers": [
+        "had written"
+      ],
+      "difficulty": 2,
+      "tip": "by + 过去时间点，用过去完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We are told _____ (not laugh) at those disabled people.",
+      "answers": [
+        "not to laugh"
+      ],
+      "difficulty": 2,
+      "tip": "be told (not) to do sth.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We should take actions _____ (protect) the flood washing the village away.",
+      "answers": [
+        "to protect"
+      ],
+      "difficulty": 2,
+      "tip": "不定式作目的状语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "More and more trees _____ (plant) in the last few years in our country.",
+      "answers": [
+        "have been planted"
+      ],
+      "difficulty": 2,
+      "tip": "现在完成时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I have some difficulty _____ (solve) these problems.",
+      "answers": [
+        "solving"
+      ],
+      "difficulty": 2,
+      "tip": "have difficulty (in) doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Tom's little dog's _____ (die) made him feel sad.",
+      "answers": [
+        "death"
+      ],
+      "difficulty": 2,
+      "tip": "名词所有格后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You will be a lucky boy. You'll _____ (give) a lot of money.",
+      "answers": [
+        "be given"
+      ],
+      "difficulty": 2,
+      "tip": "will + 被动：will be given",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The Great Wall will stop the wind from _____ (blow) the earth away.",
+      "answers": [
+        "blowing"
+      ],
+      "difficulty": 2,
+      "tip": "stop sb./sth. from doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Vegetables are not as _____ (taste) as meat.",
+      "answers": [
+        "tasty"
+      ],
+      "difficulty": 2,
+      "tip": "as + 形容词原级 + as；taste → tasty",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The little boy insisted on _____ (go) with us on that day.",
+      "answers": [
+        "going"
+      ],
+      "difficulty": 2,
+      "tip": "介词 on 后接 doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "David is a terrible student. He didn't pass the test until the _____ (twelve) time.",
+      "answers": [
+        "twelfth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 twelfth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Kate is always _____ in Maths. She thinks Maths is very _____ (interest).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "interested, interesting"
+      ],
+      "difficulty": 3,
+      "tip": "人感兴趣 interested；事物有趣 interesting",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The teacher said that the earth _____ (move) around the sun.",
+      "answers": [
+        "moves"
+      ],
+      "difficulty": 2,
+      "tip": "客观真理用一般现在时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I am a teacher. I like _____ (teacher) Day.",
+      "answers": [
+        "Teachers' Day"
+      ],
+      "difficulty": 2,
+      "tip": "教师节：Teachers' Day",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How about _____ (chat) with him now?",
+      "answers": [
+        "chatting"
+      ],
+      "difficulty": 2,
+      "tip": "how about + doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "All the people come back for this _____ (celebrate).",
+      "answers": [
+        "celebration"
+      ],
+      "difficulty": 2,
+      "tip": "动词变名词，this 后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Can you finish _____ (make) a kite in 20 minutes?",
+      "answers": [
+        "making"
+      ],
+      "difficulty": 2,
+      "tip": "finish doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He devoted most of his time to _____ (explain) the importance of protecting the environment.",
+      "answers": [
+        "explaining"
+      ],
+      "difficulty": 2,
+      "tip": "devote ... to doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Don't make any noise. Don't you know your parents _____ (sleep)?",
+      "answers": [
+        "are sleeping"
+      ],
+      "difficulty": 2,
+      "tip": "此刻正在睡觉，现在进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Not only he but also his family _____ (fly) to America already.",
+      "answers": [
+        "has flown",
+        "have flown"
+      ],
+      "difficulty": 2,
+      "tip": "就近原则，family 视为单数；already 现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ (lost) of her grandfather made her very sad.",
+      "answers": [
+        "loss"
+      ],
+      "difficulty": 2,
+      "tip": "动词 lose 的名词形式 loss",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He had a few _____ (month) off because he got badly hurt.",
+      "answers": [
+        "months"
+      ],
+      "difficulty": 2,
+      "tip": "a few 后接可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Look! Some of the students are pulling _____ (they) up the rocks.",
+      "answers": [
+        "themselves"
+      ],
+      "difficulty": 2,
+      "tip": "pull oneself up 把自己拉上去",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "An _____ (health) diet makes your body weak.",
+      "answers": [
+        "unhealthy"
+      ],
+      "difficulty": 2,
+      "tip": "使身体虚弱的饮食是不健康的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "\"Please help _____ (you) to some apples.\" Mrs Green said to them.",
+      "answers": [
+        "yourselves"
+      ],
+      "difficulty": 2,
+      "tip": "help oneself to；对多人说用 yourselves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Which smells _____ (delicious), Mary, beef or pork?",
+      "answers": [
+        "more delicious"
+      ],
+      "difficulty": 2,
+      "tip": "两者比较用比较级；多音节词加 more",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There are 12 children here. The cake should _____ (divide) into 12 parts.",
+      "answers": [
+        "be divided"
+      ],
+      "difficulty": 2,
+      "tip": "蛋糕被分，情态动词被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He _____ (charge) with theft last month.",
+      "answers": [
+        "was charged"
+      ],
+      "difficulty": 2,
+      "tip": "被指控，用过去时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's not fine today. You'd better _____ (not go) out. Why _____ (not stay) at home watching TV?（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "not go, not stay"
+      ],
+      "difficulty": 3,
+      "tip": "had better not do；Why not do",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Can you give me the right answer? Sorry, I _____ (not hear). Would you say it again?",
+      "answers": [
+        "didn't hear",
+        "did not hear"
+      ],
+      "difficulty": 2,
+      "tip": "没听清，用一般过去时否定",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What colour do you think _____ (make) you feel calm?",
+      "answers": [
+        "makes"
+      ],
+      "difficulty": 2,
+      "tip": "疑问词作主语，谓语用三单",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The weather report says that there will be much _____ (rain) next week.",
+      "answers": [
+        "rain"
+      ],
+      "difficulty": 2,
+      "tip": "much 后接不可数名词，rain 作名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Would you please come to my hometown for a _____ (two) time?",
+      "answers": [
+        "second"
+      ],
+      "difficulty": 2,
+      "tip": "序数词：a second time 第二次",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "If you _____ (true) love someone, you should also love everything that is close to him.",
+      "answers": [
+        "truly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰动词 love",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Something that is up-to-date _____ (include) the latest information.",
+      "answers": [
+        "includes"
+      ],
+      "difficulty": 2,
+      "tip": "关系代词 that 引导定语从句，谓语随先行词 something 用三单",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's _____ (use) to regret for what you have done.",
+      "answers": [
+        "useless"
+      ],
+      "difficulty": 2,
+      "tip": "后悔没有用，加后缀 -less",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We will use the things that we look forward to _____ (help) poor people.",
+      "answers": [
+        "to help"
+      ],
+      "difficulty": 2,
+      "tip": "use sth. to do sth. 表目的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What would you like _____ (tell) us about your hometown?",
+      "answers": [
+        "to tell"
+      ],
+      "difficulty": 2,
+      "tip": "would like to do",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ Your brother _____ (speak) English very well? Yes, he _____.（共 3 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "Does, speak, does"
+      ],
+      "difficulty": 3,
+      "tip": "一般现在时一般疑问句，三单用 Does；简略回答用 does",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The clothes are those _____ (shop).",
+      "answers": [
+        "shoppers"
+      ],
+      "difficulty": 2,
+      "tip": "购物的人，动词加 -er 变名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What do you buy so many vegetables for? _____ (make) dumplings.",
+      "answers": [
+        "To make"
+      ],
+      "difficulty": 2,
+      "tip": "回答 for what，用不定式表目的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I remember _____ (buy) a shirt like this, but I can't remember where I put it.",
+      "answers": [
+        "buying"
+      ],
+      "difficulty": 2,
+      "tip": "remember doing 记得做过某事",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Please take another way. This road _____ (mend).",
+      "answers": [
+        "is being mended"
+      ],
+      "difficulty": 2,
+      "tip": "此刻正在被修，现在进行时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The line of people _____ (be) endless.",
+      "answers": [
+        "is"
+      ],
+      "difficulty": 2,
+      "tip": "主语 line 是单数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What do you think _____ (make) him _____ (change) his mind yesterday?（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "made, change"
+      ],
+      "difficulty": 3,
+      "tip": "yesterday 过去时；make sb. do sth.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Why don't you make yourself _____ (hear) clearly?",
+      "answers": [
+        "heard"
+      ],
+      "difficulty": 2,
+      "tip": "make oneself heard 使自己被听到",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The doctors are trying their best to save the _____ (die) boy.",
+      "answers": [
+        "dying"
+      ],
+      "difficulty": 2,
+      "tip": "垂死的，现在分词作定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Doctors say _____ (prevent) is better than cure.",
+      "answers": [
+        "prevention"
+      ],
+      "difficulty": 2,
+      "tip": "预防，动词变名词作主语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The boy did his homework so _____ (care) that the teacher got angry.",
+      "answers": [
+        "carelessly"
+      ],
+      "difficulty": 2,
+      "tip": "老师生气，说明做得粗心，副词 carelessly",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mr Smith will give us a speech. You _____ (learn) what you _____ (never learn).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "will learn, have never learnt",
+        "will learn, have never learned"
+      ],
+      "difficulty": 3,
+      "tip": "将来时；现在完成时否定",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "If you answer the questions _____ (correct), you can't pass the exam _____ (success).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "incorrectly, successfully"
+      ],
+      "difficulty": 3,
+      "tip": "回答错误；不能成功通过，副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We all think good _____ (lead) should be confident and imaginative.",
+      "answers": [
+        "leaders"
+      ],
+      "difficulty": 2,
+      "tip": "好的领导者，可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He's _____ (modest) of the three. We all like him.",
+      "answers": [
+        "the most modest"
+      ],
+      "difficulty": 2,
+      "tip": "of the three 三者以上，用最高级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Although he is thin, he is a man of great _____. (strong)",
+      "answers": [
+        "strength"
+      ],
+      "difficulty": 2,
+      "tip": "great 后接名词 strength",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We could see the _____ (happy) on his face after he heard the bad news.",
+      "answers": [
+        "unhappiness"
+      ],
+      "difficulty": 2,
+      "tip": "听到坏消息，脸上是不快乐",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Han Mei _____ (prefer) English to Chinese last term.",
+      "answers": [
+        "preferred"
+      ],
+      "difficulty": 2,
+      "tip": "last term 过去时；prefer 双写 r",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We think it _____ (necessary) to give students tests every day. If so, the students will be very tired.",
+      "answers": [
+        "unnecessary"
+      ],
+      "difficulty": 2,
+      "tip": "学生会很累，说明没必要",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "David is _____ (busy). He's good at _____ (plan) things ahead.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "busy, planning",
+        "businesslike, planning"
+      ],
+      "difficulty": 3,
+      "tip": "David 忙；善于提前计划，介词 at 后接 doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Our English teacher uses different _____ (act) to keep us _____ (interest) in class.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "activities, interested"
+      ],
+      "difficulty": 3,
+      "tip": "不同的活动；keep sb. interested",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ (much) you eat, the _____ (health) you'll be, because _____ (eat) too much will make you _____ (health).（共 4 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "the more, the unhealthier, eating, unhealthy"
+      ],
+      "difficulty": 3,
+      "tip": "the + 比较级；动名词作主语；make sb. + adj.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Could you tell me where the 28th Olympic Games _____ (hold)?",
+      "answers": [
+        "was held"
+      ],
+      "difficulty": 2,
+      "tip": "宾语从句，奥运会被举办，过去时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's raining even _____ (heavy). I really don't know what to do.",
+      "answers": [
+        "more heavily"
+      ],
+      "difficulty": 2,
+      "tip": "even 修饰比较级；副词修饰 raining",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You can't be a film star. You should be _____ (real) from now on.",
+      "answers": [
+        "more realistic"
+      ],
+      "difficulty": 2,
+      "tip": "更现实一点，形容词比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You have to keep _____ (quiet) while you _____ (watch) the film.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "quiet, are watching",
+        "quiet, watch"
+      ],
+      "difficulty": 3,
+      "tip": "keep + adj.；while 引导的进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I saw a film _____ (star) Gongli and _____ (direct) by Zhang Yimou yesterday.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "starring, directed"
+      ],
+      "difficulty": 3,
+      "tip": "现在分词作后置定语；过去分词表被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We like romantic films because they usually have happy _____ (end).",
+      "answers": [
+        "endings"
+      ],
+      "difficulty": 2,
+      "tip": "happy endings 圆满的结局，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "When the doctor arrived, the patient _____ (die) for ten minutes.",
+      "answers": [
+        "had been dead"
+      ],
+      "difficulty": 2,
+      "tip": "die 是瞬间动词，持续用 be dead；过去完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The old man was the first one _____ (call) the police after the accident.",
+      "answers": [
+        "to call"
+      ],
+      "difficulty": 2,
+      "tip": "the first one + 不定式作定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "No one except Amy and Tom _____ (be) to China before.",
+      "answers": [
+        "has been"
+      ],
+      "difficulty": 2,
+      "tip": "no one 作主语，谓语单数；before 现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "If you are not _____ (good) by then, I'll take you to see the doctor.",
+      "answers": [
+        "well"
+      ],
+      "difficulty": 2,
+      "tip": "be well 身体好",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many thousands of trees should _____ (plant) on the mountains.",
+      "answers": [
+        "be planted"
+      ],
+      "difficulty": 2,
+      "tip": "树被种，情态动词被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The train _____ just _____ (leave). You have to wait for the next.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "has, left"
+      ],
+      "difficulty": 3,
+      "tip": "火车刚走，对现在有影响",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "A new bridge _____ (build) over the river last year.",
+      "answers": [
+        "was built"
+      ],
+      "difficulty": 2,
+      "tip": "last year 过去时；桥被建，被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My father often _____ (tell) us a story in the evening. This evening he _____ (tell) two stories.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "tells, will tell"
+      ],
+      "difficulty": 3,
+      "tip": "often 一般现在时；this evening 将来时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Could you speak a little _____ (loud)? I can't hear you.",
+      "answers": [
+        "more loudly",
+        "louder"
+      ],
+      "difficulty": 2,
+      "tip": "a little 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Five years _____ (pass) since I _____ (meet) him last.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "has passed, met"
+      ],
+      "difficulty": 3,
+      "tip": "一段时间 since 一般过去时从句，主句现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "When seeing the girl yesterday, I just forgot when _____ (meet) her before.",
+      "answers": [
+        "to meet"
+      ],
+      "difficulty": 2,
+      "tip": "参考答案为不定式（疑问词+to do）",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The problems between the countries should be dealt with _____ (peace).",
+      "answers": [
+        "peacefully"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰动词 dealt with",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It is my mother's _____ (four) birthday today.",
+      "answers": [
+        "fortieth"
+      ],
+      "difficulty": 2,
+      "tip": "四十岁生日，序数词 fortieth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I think this book is well worth _____ (see).",
+      "answers": [
+        "seeing"
+      ],
+      "difficulty": 2,
+      "tip": "be worth doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There _____ (be) some rice and noodles on the table.",
+      "answers": [
+        "is"
+      ],
+      "difficulty": 2,
+      "tip": "there be 就近原则，rice 不可数，用 is",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Some rice and noodles _____ (be) on the table just now.",
+      "answers": [
+        "were"
+      ],
+      "difficulty": 2,
+      "tip": "just now 过去时；主语 Some rice and noodles 复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In front of the house _____ (be) some flowers.",
+      "answers": [
+        "are"
+      ],
+      "difficulty": 2,
+      "tip": "倒装句，主语 flowers 复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Would you please _____ (not smoke) here?",
+      "answers": [
+        "not smoke"
+      ],
+      "difficulty": 2,
+      "tip": "Would you please not do sth.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Everyone seems to enjoy _____ (they) a lot.",
+      "answers": [
+        "themselves"
+      ],
+      "difficulty": 2,
+      "tip": "enjoy oneself 玩得开心",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's half an _____ (hour) from my home to the park on foot.",
+      "answers": [
+        "hour"
+      ],
+      "difficulty": 2,
+      "tip": "half an hour 半小时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's thirty _____ (minute) walk from my home to the park.",
+      "answers": [
+        "minutes'"
+      ],
+      "difficulty": 2,
+      "tip": "名词所有格表时间：thirty minutes' walk",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "After _____ (read), the book should _____ (pass) onto the next student.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "being read, be passed"
+      ],
+      "difficulty": 3,
+      "tip": "介词后被动动名词；情态动词被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The victim _____ (see) _____ (walk) along the street at that moment.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "was seen, walking"
+      ],
+      "difficulty": 3,
+      "tip": "被看见，be seen doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ The police _____ (search) the house for the thief or _____ (check) the scene for fingerprints and other clues when you _____ (see) them?（共 4 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "Were, searching, checking, saw"
+      ],
+      "difficulty": 3,
+      "tip": "过去进行时的疑问句；when 引导的过去时间点",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Hello Kitty smiled while we _____ (clap) our hands for him?",
+      "answers": [
+        "were clapping"
+      ],
+      "difficulty": 2,
+      "tip": "while 引导的过去进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Great changes _____ (take) place during the past few years.",
+      "answers": [
+        "have taken"
+      ],
+      "difficulty": 2,
+      "tip": "during the past few years 现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "By the end of last month, no new bird flu cases _____ (find) in our city.",
+      "answers": [
+        "had been found"
+      ],
+      "difficulty": 2,
+      "tip": "by the end of last month 过去完成时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's _____ (frighten) story I _____ ever (hear).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "the most frightening, have heard"
+      ],
+      "difficulty": 3,
+      "tip": "最高级 + ever 引导的现在完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Millie often _____ (miss) her family when she was out.",
+      "answers": [
+        "missed"
+      ],
+      "difficulty": 2,
+      "tip": "when she was out 过去时，主句同用过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They have decided to take no _____ (far) action.",
+      "answers": [
+        "further"
+      ],
+      "difficulty": 2,
+      "tip": "further action 进一步行动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many people used to _____ (write) to friends. Nowadays people are used to (send) _____ to friends.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "write, sending"
+      ],
+      "difficulty": 3,
+      "tip": "used to do；be used to doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ (safe) is the most important thing.",
+      "answers": [
+        "Safety"
+      ],
+      "difficulty": 2,
+      "tip": "形容词变名词作主语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We should speak to the old even _____ (polite).",
+      "answers": [
+        "more politely"
+      ],
+      "difficulty": 2,
+      "tip": "even 修饰比较级；副词修饰 speak",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I won't go to the party unless I _____ (invite).",
+      "answers": [
+        "am invited"
+      ],
+      "difficulty": 2,
+      "tip": "unless 条件句，主将从现；被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He is so careless that his homework _____ (full) with mistakes.",
+      "answers": [
+        "is filled"
+      ],
+      "difficulty": 2,
+      "tip": "be filled with 充满",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She said if she _____ (give) another chance, she _____ (do) it much better.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "was given, would do"
+      ],
+      "difficulty": 3,
+      "tip": "过去将来；虚拟语气 if 从句用过去式被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In class, the teacher told us there _____ (be) twelve months in a year.",
+      "answers": [
+        "are"
+      ],
+      "difficulty": 2,
+      "tip": "客观事实，一般现在时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He with his classmates often _____ (spend) as much as he can _____ (help) the poor.（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "spends, help"
+      ],
+      "difficulty": 3,
+      "tip": "with 连接的主语随 He 用三单；can 后接原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The murder _____ (occur) before the police arrived.",
+      "answers": [
+        "had occurred"
+      ],
+      "difficulty": 2,
+      "tip": "在过去之前发生，过去完成时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Three _____ (five) of the students in our class like English best.",
+      "answers": [
+        "fifths"
+      ],
+      "difficulty": 2,
+      "tip": "分数：three fifths",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My mother _____ (cook) when the telephone rang.",
+      "answers": [
+        "was cooking"
+      ],
+      "difficulty": 2,
+      "tip": "电话响时正在做饭，过去进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You should not devote too much time to _____ (solve) the problem.",
+      "answers": [
+        "solving"
+      ],
+      "difficulty": 2,
+      "tip": "devote ... to doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Why not _____ (visit) our local theatre now?",
+      "answers": [
+        "visit"
+      ],
+      "difficulty": 2,
+      "tip": "Why not do 为什么不做",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Dried fish always tastes _____ (salt).",
+      "answers": [
+        "salty"
+      ],
+      "difficulty": 2,
+      "tip": "系动词 taste + 形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I think Lucy is _____ (young) of the two.",
+      "answers": [
+        "the younger"
+      ],
+      "difficulty": 2,
+      "tip": "of the two 两者中较...的，用 the + 比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We look forward to _____ (see) you at the party.",
+      "answers": [
+        "seeing"
+      ],
+      "difficulty": 2,
+      "tip": "look forward to doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How much _____ this pair of jeans _____ (cost)?（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "does, cost"
+      ],
+      "difficulty": 3,
+      "tip": "一般现在时疑问句，主语 pair 三单",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You _____ (help) her with her English next week, aren't you?",
+      "answers": [
+        "are going to help"
+      ],
+      "difficulty": 2,
+      "tip": "反意疑问句 aren't you，对应 are going to",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This book is _____ (help) to the children.",
+      "answers": [
+        "helpful"
+      ],
+      "difficulty": 2,
+      "tip": "be helpful to 对...有帮助",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She plays and sings well. She is very _____ (music).",
+      "answers": [
+        "musical"
+      ],
+      "difficulty": 2,
+      "tip": "有音乐才能的，形容词 musical",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He was ill yesterday. He is even _____ (ill) today.",
+      "answers": [
+        "worse"
+      ],
+      "difficulty": 2,
+      "tip": "ill 的比较级 worse",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Tell your friend _____ (not be) late this afternoon.",
+      "answers": [
+        "not to be"
+      ],
+      "difficulty": 2,
+      "tip": "tell sb. not to do sth.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Listen! The children _____ (chat) in the next room.",
+      "answers": [
+        "are chatting"
+      ],
+      "difficulty": 2,
+      "tip": "Listen! 提示现在进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There _____ (be) a softball match tonight.",
+      "answers": [
+        "will be"
+      ],
+      "difficulty": 2,
+      "tip": "tonight 将来时；there will be",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you like the curtain _____ (hang) on the wall?",
+      "answers": [
+        "hanging"
+      ],
+      "difficulty": 2,
+      "tip": "现在分词作后置定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We had a _____ (please) evening at Ann's house.",
+      "answers": [
+        "pleasant"
+      ],
+      "difficulty": 2,
+      "tip": "形容词作定语，pleasant 愉快的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Between my parents, my father looks _____ (old).",
+      "answers": [
+        "older"
+      ],
+      "difficulty": 2,
+      "tip": "between 两者之间，比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What language _____ (speak) in China?",
+      "answers": [
+        "is spoken"
+      ],
+      "difficulty": 2,
+      "tip": "语言被说，一般现在时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The twins _____ (stay) in London for a week last year.",
+      "answers": [
+        "stayed"
+      ],
+      "difficulty": 2,
+      "tip": "last year 一般过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ you _____ (have) a good rest last night?（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "Did, have"
+      ],
+      "difficulty": 3,
+      "tip": "last night 过去时，Did + 动词原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My cousin _____ (not do) her homework on Sundays.",
+      "answers": [
+        "doesn't do",
+        "does not do"
+      ],
+      "difficulty": 2,
+      "tip": "一般现在时否定，主语三单",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I didn't know what _____ (happen) to China in a century.",
+      "answers": [
+        "would happen"
+      ],
+      "difficulty": 2,
+      "tip": "宾语从句主句过去时，从句用过去将来时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He said that the computer _____ (use) the next day.",
+      "answers": [
+        "would be used"
+      ],
+      "difficulty": 2,
+      "tip": "the next day 过去将来时；电脑被用，被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The dog _____ (lie) on the floor when I came in.",
+      "answers": [
+        "was lying"
+      ],
+      "difficulty": 2,
+      "tip": "when 引导的过去时间点，过去进行时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He'll telephone us as soon as he _____ (arrive) there.",
+      "answers": [
+        "arrives"
+      ],
+      "difficulty": 2,
+      "tip": "as soon as 时间状语从句，主将从现",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She found a purse _____ (lie) on the floor when she came into the room.",
+      "answers": [
+        "lying"
+      ],
+      "difficulty": 2,
+      "tip": "现在分词作宾补",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Simon made a _____ (decide) not to go on the school trip next week.",
+      "answers": [
+        "decision"
+      ],
+      "difficulty": 2,
+      "tip": "a 后接名词，动词 decide 的名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We must do something to prevent the wooden bridge from _____ (wash) away.",
+      "answers": [
+        "being washed"
+      ],
+      "difficulty": 2,
+      "tip": "prevent ... from being done",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We were told that CCTV3 _____ (cover) live the Super Girl the next week.",
+      "answers": [
+        "would cover"
+      ],
+      "difficulty": 2,
+      "tip": "宾语从句过去将来时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mary is an _____ (act) girl. She seldom takes part in school _____ (act).（共 2 空，答案之间用逗号或空格隔开）",
+      "answers": [
+        "active, activities"
+      ],
+      "difficulty": 3,
+      "tip": "积极的；学校活动，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Have you received my _____ (invite) letter?",
+      "answers": [
+        "invitation"
+      ],
+      "difficulty": 2,
+      "tip": "名词作定语：invitation letter",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Would you mind making a little less _____? They are having a meeting at the moment. (noisy)",
+      "answers": [
+        "noise"
+      ],
+      "difficulty": 2,
+      "tip": "less 后接不可数名词 noise",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The Smiths live on the _____ floor of the highrise. (nine)",
+      "answers": [
+        "ninth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 ninth（去 e 加 th）",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "All the great _____ are respected (尊敬) by the world. (invent)",
+      "answers": [
+        "inventors"
+      ],
+      "difficulty": 2,
+      "tip": "伟大的发明家，可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My pet is a _____ cat. She is very lovely. (male)",
+      "answers": [
+        "female"
+      ],
+      "difficulty": 2,
+      "tip": "她是母猫，male 的反义词 female",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I'll do my homework more _____ next time. (care)",
+      "answers": [
+        "carefully"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 do，比较级 more carefully",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "When you study a foreign language, it's important to make a good _____. (begin)",
+      "answers": [
+        "beginning"
+      ],
+      "difficulty": 2,
+      "tip": "a good beginning 良好的开端",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Everyone knows such kind of books is _____ to children. They shouldn't be sold at any bookstore. (harm)",
+      "answers": [
+        "harmful"
+      ],
+      "difficulty": 2,
+      "tip": "be harmful to 对...有害",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In the past punishment (惩罚) was decided by the university. The student had no _____ but to accept it. (choose)",
+      "answers": [
+        "choice"
+      ],
+      "difficulty": 2,
+      "tip": "have no choice but to do",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Our teacher told us the _____ story I had ever heard at yesterday's class meeting. (sad)",
+      "answers": [
+        "saddest"
+      ],
+      "difficulty": 2,
+      "tip": "the + 最高级，ever 表范围",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ Lesson is very difficult but very important. You must learn it by heart. (twelve)",
+      "answers": [
+        "Twelfth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词，twelve 变 f 加 th",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They looked very _____ in the idea. (interest)",
+      "answers": [
+        "interested"
+      ],
+      "difficulty": 2,
+      "tip": "人感兴趣，用 interested",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "After they got on the bus, they found two _____. (sit)",
+      "answers": [
+        "seats"
+      ],
+      "difficulty": 2,
+      "tip": "找到两个座位，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Help _____ to the fish, everyone. (you)",
+      "answers": [
+        "yourselves",
+        "yourself"
+      ],
+      "difficulty": 2,
+      "tip": "help oneself to 随便吃；对大家说用 yourselves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What we have had is just part of the truth. We should try to get _____ information about it. (far)",
+      "answers": [
+        "further"
+      ],
+      "difficulty": 2,
+      "tip": "further information 进一步的信息",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "A _____ sight stopped them from going forward. (frighten)",
+      "answers": [
+        "frightening"
+      ],
+      "difficulty": 2,
+      "tip": "令人恐惧的，修饰物用 -ing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He seemed very _____. He got a D in the English test. (happy)",
+      "answers": [
+        "unhappy"
+      ],
+      "difficulty": 2,
+      "tip": "考得差所以不高兴",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Before you start this work, you should try to realize its _____. (important)",
+      "answers": [
+        "importance"
+      ],
+      "difficulty": 2,
+      "tip": "物主代词后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "March 8 is _____ Day. (woman)",
+      "answers": [
+        "Women's"
+      ],
+      "difficulty": 2,
+      "tip": "妇女节 Women's Day",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This book belongs to you. Where is _____? (me)",
+      "answers": [
+        "mine"
+      ],
+      "difficulty": 2,
+      "tip": "名词性物主代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The visitors are _____ students. (main)",
+      "answers": [
+        "mainly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰名词性成分，主要是学生",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you know about the _____ of the book? (write)",
+      "answers": [
+        "writer"
+      ],
+      "difficulty": 2,
+      "tip": "the writer of the book 书的作者",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Can you show me your _____ of coins? (collect)",
+      "answers": [
+        "collection"
+      ],
+      "difficulty": 2,
+      "tip": "your collection of 你收集的...",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "To my _____, I got full marks for maths last week. (surprised)",
+      "answers": [
+        "surprise"
+      ],
+      "difficulty": 2,
+      "tip": "to one's surprise 令某人惊讶的是",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In this new housing estate there stand a lot of high and magnificent _____. (build)",
+      "answers": [
+        "buildings"
+      ],
+      "difficulty": 2,
+      "tip": "高大的建筑，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In winter, most of the rivers and lakes are _____. It becomes a world of ice. (freeze)",
+      "answers": [
+        "frozen"
+      ],
+      "difficulty": 2,
+      "tip": "be frozen 被冻住，表状态",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Then he slowly walked _____ the house. (pass)",
+      "answers": [
+        "past"
+      ],
+      "difficulty": 2,
+      "tip": "walk past 走过",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you know who is the _____ of the English contest? (win)",
+      "answers": [
+        "winner"
+      ],
+      "difficulty": 2,
+      "tip": "比赛的获胜者",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Peter is very _____. I'm sure he will come to take care of your baby when he's asked to. (help)",
+      "answers": [
+        "helpful"
+      ],
+      "difficulty": 2,
+      "tip": "乐于助人的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The Yangtze River is the _____ longest river in the world. (three)",
+      "answers": [
+        "third"
+      ],
+      "difficulty": 2,
+      "tip": "the third longest 第三长",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ to meet all of you here. (please)",
+      "answers": [
+        "Pleased"
+      ],
+      "difficulty": 2,
+      "tip": "Pleased to meet you 很高兴见到你们",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Now more and more gardens are being built in our _____. (neighbour)",
+      "answers": [
+        "neighbourhood",
+        "neighborhood"
+      ],
+      "difficulty": 2,
+      "tip": "在我们的社区，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's very important for us to learn English _____. (good)",
+      "answers": [
+        "well"
+      ],
+      "difficulty": 2,
+      "tip": "learn well 学得好，副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Both our teacher and my mother are satisfied with my _____. (honest)",
+      "answers": [
+        "honesty"
+      ],
+      "difficulty": 2,
+      "tip": "物主代词后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Oliver Twist ate the cake _____. (hungry)",
+      "answers": [
+        "hungrily"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 ate",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Of all the boys, Li Ming studies _____. (hard)",
+      "answers": [
+        "hardest"
+      ],
+      "difficulty": 2,
+      "tip": "of all 最高级，副词 hard 的最高级 hardest",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We are all pleased to hear that the _____ went on very well. (operate)",
+      "answers": [
+        "operation"
+      ],
+      "difficulty": 2,
+      "tip": "the 后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The children in this kindergarten have been trained to take care of _____ though they are only six years old. (they)",
+      "answers": [
+        "themselves"
+      ],
+      "difficulty": 2,
+      "tip": "take care of oneself",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Could you tell me who will give us a _____ on children's education? (speak)",
+      "answers": [
+        "speech"
+      ],
+      "difficulty": 2,
+      "tip": "give a speech 做演讲",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "These modern machines work _____. (automatic)",
+      "answers": [
+        "automatically"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 work",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This cartoon film is _____ than the one I saw last Saturday. (fun)",
+      "answers": [
+        "funnier"
+      ],
+      "difficulty": 2,
+      "tip": "than 前用比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Will you please tell me how much the _____ is? (post)",
+      "answers": [
+        "postage"
+      ],
+      "difficulty": 2,
+      "tip": "邮资",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The twin sisters used to be _____ in Hollywood. (act)",
+      "answers": [
+        "actresses"
+      ],
+      "difficulty": 2,
+      "tip": "双胞胎姐妹，女演员复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Actions speak more _____ than words. (loud)",
+      "answers": [
+        "loudly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 speak，more loudly",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I am _____ about my schoolwork because I haven't worked hard this term. (worry)",
+      "answers": [
+        "worried"
+      ],
+      "difficulty": 2,
+      "tip": "be worried about 担心",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Your pet dog is so _____ that all of us like to play with it. (love)",
+      "answers": [
+        "lovely"
+      ],
+      "difficulty": 2,
+      "tip": "可爱的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It has been snowing _____ for a whole day. (heavy)",
+      "answers": [
+        "heavily"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 snowing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We have been told the _____ of the case. (true)",
+      "answers": [
+        "truth"
+      ],
+      "difficulty": 2,
+      "tip": "the truth 真相",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Have you made your _____ yet? (decide)",
+      "answers": [
+        "decision"
+      ],
+      "difficulty": 2,
+      "tip": "make a decision 做决定",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "People from Italy are called _____. (Italy)",
+      "answers": [
+        "Italians"
+      ],
+      "difficulty": 2,
+      "tip": "意大利人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I _____ where he comes from. (wonderful)",
+      "answers": [
+        "wonder"
+      ],
+      "difficulty": 2,
+      "tip": "wonder 想知道，动词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The weather in April is _____, so you'd better take more clothes with you. (change)",
+      "answers": [
+        "changeable"
+      ],
+      "difficulty": 2,
+      "tip": "天气多变的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Ferries come and go on the river as _____ as boats. (quick)",
+      "answers": [
+        "quickly"
+      ],
+      "difficulty": 2,
+      "tip": "as ... as 之间用副词修饰 come and go",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Listen, everybody, we will meet at the _____ of the cinema at 4 pm. (enter)",
+      "answers": [
+        "entrance"
+      ],
+      "difficulty": 2,
+      "tip": "入口，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You cannot eat so much fast food, because it is _____. (health)",
+      "answers": [
+        "unhealthy"
+      ],
+      "difficulty": 2,
+      "tip": "快餐吃多了不健康",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It is reported that three _____ have been put into prison. (Canada)",
+      "answers": [
+        "Canadians"
+      ],
+      "difficulty": 2,
+      "tip": "加拿大人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Time flies _____ and never returns. (swift)",
+      "answers": [
+        "swiftly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 flies",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We saw her running _____ the street just now. (cross)",
+      "answers": [
+        "across"
+      ],
+      "difficulty": 2,
+      "tip": "run across 跑过",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do English people shake hands as often as _____? (Germany)",
+      "answers": [
+        "Germans"
+      ],
+      "difficulty": 2,
+      "tip": "德国人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We all know that there's no _____ thing on the moon. (live)",
+      "answers": [
+        "living"
+      ],
+      "difficulty": 2,
+      "tip": "living thing 生物",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In order to make the trip _____ for his children, Mr. Green kept the name of the destination (目的地) a secret. (excite)",
+      "answers": [
+        "exciting"
+      ],
+      "difficulty": 2,
+      "tip": "make sth. + adj.；旅行令人兴奋",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "A _____ team from China will arrive in America next week. (medicine)",
+      "answers": [
+        "medical"
+      ],
+      "difficulty": 2,
+      "tip": "医疗队，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This morning I lost my handbag and this afternoon I fell off my bike and broke my leg. I think it is an _____ day. (luck)",
+      "answers": [
+        "unlucky"
+      ],
+      "difficulty": 2,
+      "tip": "倒霉的一天",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many students are not able to pay their college _____. (expensive)",
+      "answers": [
+        "expenses"
+      ],
+      "difficulty": 2,
+      "tip": "大学费用，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "British people eat a large number of _____. (potato)",
+      "answers": [
+        "potatoes"
+      ],
+      "difficulty": 2,
+      "tip": "a large number of + 可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She seems an _____ girl. (honesty)",
+      "answers": [
+        "honest"
+      ],
+      "difficulty": 2,
+      "tip": "诚实的，an 后接元音音素开头形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We tried all sorts of _____, but they were all useless. (medical)",
+      "answers": [
+        "medicine"
+      ],
+      "difficulty": 2,
+      "tip": "各种药物，不可数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The digital (数码) camera is one of the _____ of the modern science. (wonderfully)",
+      "answers": [
+        "wonders"
+      ],
+      "difficulty": 2,
+      "tip": "one of the + 复数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I wouldn't do business with such a _____ man. (fool)",
+      "answers": [
+        "foolish"
+      ],
+      "difficulty": 2,
+      "tip": "愚蠢的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Carl looks much _____ than before. (health)",
+      "answers": [
+        "healthier"
+      ],
+      "difficulty": 2,
+      "tip": "much 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I was _____ to meet Jane in a foreign country. (surprise)",
+      "answers": [
+        "surprised"
+      ],
+      "difficulty": 2,
+      "tip": "人感到惊讶，用 -ed 形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The mother was _____ to the brave man who had saved her son. (thank)",
+      "answers": [
+        "thankful"
+      ],
+      "difficulty": 2,
+      "tip": "be thankful to 感谢",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I happened to meet a group of _____ on my way home yesterday. (France)",
+      "answers": [
+        "Frenchmen"
+      ],
+      "difficulty": 2,
+      "tip": "法国人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The little boy can run a marathon in _____ than three hours. (little)",
+      "answers": [
+        "less"
+      ],
+      "difficulty": 2,
+      "tip": "little 的比较级 less",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I was told that my class teacher's daughter would leave _____ school this July. (second)",
+      "answers": [
+        "secondary"
+      ],
+      "difficulty": 2,
+      "tip": "secondary school 中学",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's a _____ to have a picnic with all the family members. (please)",
+      "answers": [
+        "pleasure"
+      ],
+      "difficulty": 2,
+      "tip": "a pleasure 乐事",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The lost calculator has been returned to its _____. (own)",
+      "answers": [
+        "owner"
+      ],
+      "difficulty": 2,
+      "tip": "物归原主，物主",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Be sure to let me know whenever you are in _____. (dangerous)",
+      "answers": [
+        "danger"
+      ],
+      "difficulty": 2,
+      "tip": "in danger 处于危险",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The completion (完成) of the big bridge made every one of us _____ and happy. (exciting)",
+      "answers": [
+        "excited"
+      ],
+      "difficulty": 2,
+      "tip": "人感到兴奋，-ed 形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ is not so good as we expected. (perform)",
+      "answers": [
+        "performance"
+      ],
+      "difficulty": 2,
+      "tip": "表现，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What a _____ day it is today! Shall we go to have a picnic in the countryside? (sun)",
+      "answers": [
+        "sunny"
+      ],
+      "difficulty": 2,
+      "tip": "晴朗的，名词变形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The tall _____ is one of my father's best friends. (art)",
+      "answers": [
+        "artist"
+      ],
+      "difficulty": 2,
+      "tip": "艺术家，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Have you decided to take the headmaster's _____? (advise)",
+      "answers": [
+        "advice"
+      ],
+      "difficulty": 2,
+      "tip": "建议，不可数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Even _____, he lost his job. (bad)",
+      "answers": [
+        "worse"
+      ],
+      "difficulty": 2,
+      "tip": "even 修饰比较级，更糟的是",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Please answer the _____ questions. (follow)",
+      "answers": [
+        "following"
+      ],
+      "difficulty": 2,
+      "tip": "以下的问题",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many people became _____ after the fire. (home)",
+      "answers": [
+        "homeless"
+      ],
+      "difficulty": 2,
+      "tip": "无家可归的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ of the restaurant is quite good. (serve)",
+      "answers": [
+        "service"
+      ],
+      "difficulty": 2,
+      "tip": "服务，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ speaking, the computer has become an important part of our life. (general)",
+      "answers": [
+        "Generally"
+      ],
+      "difficulty": 2,
+      "tip": "一般来说，副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I thought the _____ was quite dull at yesterday's party. (recite)",
+      "answers": [
+        "recitation"
+      ],
+      "difficulty": 2,
+      "tip": "背诵，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ of the river is still a secret. (long)",
+      "answers": [
+        "length"
+      ],
+      "difficulty": 2,
+      "tip": "长度，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "No one knew why the baby kept _____. (cry)",
+      "answers": [
+        "crying"
+      ],
+      "difficulty": 2,
+      "tip": "keep doing 一直做",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Life today is becoming harder and busier, so everyone should have his own way of _____. (relax)",
+      "answers": [
+        "relaxation"
+      ],
+      "difficulty": 2,
+      "tip": "介词后接名词，放松",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In _____ to hard work, we need some good ways to succeed. (add)",
+      "answers": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "tip": "in addition to 除...之外",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I am fond of _____ fiction. (scientist)",
+      "answers": [
+        "science"
+      ],
+      "difficulty": 2,
+      "tip": "science fiction 科幻小说",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's _____ of you to make such a decision. (wisdom)",
+      "answers": [
+        "wise"
+      ],
+      "difficulty": 2,
+      "tip": "It's + adj. + of you",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Quite a few _____ houses have been built for the tourists around the lake. (wood)",
+      "answers": [
+        "wooden"
+      ],
+      "difficulty": 2,
+      "tip": "木制的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The passenger plane landed _____ at last after flying in the storm for about one hour. (safe)",
+      "answers": [
+        "safely"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 landed",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My family have been to Beijing _____ to climb the Great Wall. (two)",
+      "answers": [
+        "twice"
+      ],
+      "difficulty": 2,
+      "tip": "两次，副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "One shouldn't give up easily if he is determined to _____. (success)",
+      "answers": [
+        "succeed"
+      ],
+      "difficulty": 2,
+      "tip": "be determined to do，动词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Laura's husband works as a _____ in a bank. (message)",
+      "answers": [
+        "messenger"
+      ],
+      "difficulty": 2,
+      "tip": "信使，职业名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The harder you work, the _____ progress you'll make. (great)",
+      "answers": [
+        "greater"
+      ],
+      "difficulty": 2,
+      "tip": "the + 比较级, the + 比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It will _____ rain this afternoon. (impossible)",
+      "answers": [
+        "possibly"
+      ],
+      "difficulty": 2,
+      "tip": "副词 possibly 可能地，修饰 rain",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "People from different _____ come together to visit the famous museum. (country)",
+      "answers": [
+        "countries"
+      ],
+      "difficulty": 2,
+      "tip": "different 后接复数；y 变 ies",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He can do everything on _____ own. (he)",
+      "answers": [
+        "his"
+      ],
+      "difficulty": 2,
+      "tip": "on one's own 靠自己，物主代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "About two _____ ride in the bus will take you to the seaside. (hour)",
+      "answers": [
+        "hours'"
+      ],
+      "difficulty": 2,
+      "tip": "名词所有格表时间：two hours' ride",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I would like to buy three kilos of _____. (tomato)",
+      "answers": [
+        "tomatoes"
+      ],
+      "difficulty": 2,
+      "tip": "以 o 结尾的有生命蔬菜加 es",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What nice _____! Let's put them on the walls of the meeting room. (paint)",
+      "answers": [
+        "paintings"
+      ],
+      "difficulty": 2,
+      "tip": "画作，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How often do you take your son to the _____ Palace? (child)",
+      "answers": [
+        "Children's"
+      ],
+      "difficulty": 2,
+      "tip": "少年宫 Children's Palace",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In the _____ century, science is developing very fast. (twenty-one)",
+      "answers": [
+        "twenty-first"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 twenty-first",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "To be _____, I think you didn't sing as well as Jack. (honesty)",
+      "answers": [
+        "honest"
+      ],
+      "difficulty": 2,
+      "tip": "to be honest 说实话",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you know if the headmistress of the school is a _____ teacher? (chemical)",
+      "answers": [
+        "chemistry"
+      ],
+      "difficulty": 2,
+      "tip": "chemistry teacher 化学老师",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The patient is getting _____. The doctors will use new medicine for him. (ill)",
+      "answers": [
+        "worse"
+      ],
+      "difficulty": 2,
+      "tip": "病情恶化，ill 的比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "\"What can I do for you?\" the _____ asked. (library)",
+      "answers": [
+        "librarian"
+      ],
+      "difficulty": 2,
+      "tip": "图书管理员",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ food is sold in lots of supermarkets. (freeze)",
+      "answers": [
+        "Frozen"
+      ],
+      "difficulty": 2,
+      "tip": "冷冻食品，过去分词作定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We have plenty of _____ after class. (active)",
+      "answers": [
+        "activities"
+      ],
+      "difficulty": 2,
+      "tip": "plenty of + 可数名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "A doctor's duty is to save people's _____. (life)",
+      "answers": [
+        "lives"
+      ],
+      "difficulty": 2,
+      "tip": "人们的生命，复数 lives",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She lives in Britain but has French _____. (national)",
+      "answers": [
+        "nationality"
+      ],
+      "difficulty": 2,
+      "tip": "法国国籍",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In winter, British people use _____ instead of air-conditioners. (heat)",
+      "answers": [
+        "heaters",
+        "heater"
+      ],
+      "difficulty": 2,
+      "tip": "取暖器，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's not _____ to wear your school uniform on Friday. (need)",
+      "answers": [
+        "needed"
+      ],
+      "difficulty": 2,
+      "tip": "周五不需要穿校服，be needed 被需要",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Your homework today is to _____ all these new words. (memory)",
+      "answers": [
+        "memorize"
+      ],
+      "difficulty": 2,
+      "tip": "记住，动词，to 后接原形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This is an _____ door. You needn't press any button. (automatically)",
+      "answers": [
+        "automatic"
+      ],
+      "difficulty": 2,
+      "tip": "自动门，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Hard _____ is very important to every player who wants to be successful in the match. (train)",
+      "answers": [
+        "training"
+      ],
+      "difficulty": 2,
+      "tip": "刻苦训练，动名词作名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She took the two o'clock _____ to Chicago just now. (fly)",
+      "answers": [
+        "flight"
+      ],
+      "difficulty": 2,
+      "tip": "航班，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "In _____ weather, the water is always covered with ice. (freeze)",
+      "answers": [
+        "freezing"
+      ],
+      "difficulty": 2,
+      "tip": "冰冻的天气",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The old lady was too _____ to say a word. (frighten)",
+      "answers": [
+        "frightened"
+      ],
+      "difficulty": 2,
+      "tip": "人感到害怕，-ed 形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It was too dark for us to see anything _____. (clear)",
+      "answers": [
+        "clearly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 see",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My mum does _____ once a week. (shop)",
+      "answers": [
+        "shopping"
+      ],
+      "difficulty": 2,
+      "tip": "do the shopping 购物",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "George Stephenson became famous in his _____. (twenty)",
+      "answers": [
+        "twenties"
+      ],
+      "difficulty": 2,
+      "tip": "in one's twenties 某人二十多岁时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We all found the film very _____. (interest)",
+      "answers": [
+        "interesting"
+      ],
+      "difficulty": 2,
+      "tip": "电影有趣，用 -ing 形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "That girl's _____ hair attracted all of us. (gold)",
+      "answers": [
+        "golden"
+      ],
+      "difficulty": 2,
+      "tip": "金色的头发，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The weather report says, \"It's _____ today.\" (cloud)",
+      "answers": [
+        "cloudy"
+      ],
+      "difficulty": 2,
+      "tip": "多云的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "As we entered the garden, we saw a little girl _____ on the grass in the sun. (lie)",
+      "answers": [
+        "lying"
+      ],
+      "difficulty": 2,
+      "tip": "see sb. doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's great _____ to play chess on the internet. (funny)",
+      "answers": [
+        "fun"
+      ],
+      "difficulty": 2,
+      "tip": "great fun 很有趣",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "After showing the students how to do this experiment, the teacher told them that had been a _____ change. (physics)",
+      "answers": [
+        "physical"
+      ],
+      "difficulty": 2,
+      "tip": "物理变化，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Lin Tao is one of the most _____ boys in the class, because he never gets to school on time. (lazy)",
+      "answers": [
+        "laziest",
+        "lazy"
+      ],
+      "difficulty": 2,
+      "tip": "one of the + 最高级 + 复数名词；lazy 的最高级是 laziest",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____, we won the basketball match without difficulty. (luck)",
+      "answers": [
+        "Luckily"
+      ],
+      "difficulty": 2,
+      "tip": "副词作句首状语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The monkey looked at _____ in the mirror. (it)",
+      "answers": [
+        "itself"
+      ],
+      "difficulty": 2,
+      "tip": "look at oneself",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I wondered whether the bag was that _____. (lady)",
+      "answers": [
+        "lady's"
+      ],
+      "difficulty": 2,
+      "tip": "那位女士的包，名词所有格",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The shopping centre is always _____ of customers at weekends. (fill)",
+      "answers": [
+        "full"
+      ],
+      "difficulty": 2,
+      "tip": "be full of 充满",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Do you know the _____ of the nearest police station? (located)",
+      "answers": [
+        "location"
+      ],
+      "difficulty": 2,
+      "tip": "位置，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I helped the old man to show my _____. (kind)",
+      "answers": [
+        "kindness"
+      ],
+      "difficulty": 2,
+      "tip": "表达善意，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ is more important than wealth. (healthy)",
+      "answers": [
+        "Health"
+      ],
+      "difficulty": 2,
+      "tip": "健康，名词作主语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Nothing is _____ if you set your mind to it. (possible)",
+      "answers": [
+        "impossible"
+      ],
+      "difficulty": 2,
+      "tip": "只要下决心就没有不可能的事",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The sun is shining _____. Let's go for a picnic. (bright)",
+      "answers": [
+        "brightly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 shining",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Don't hesitate to ask if you have any _____ when doing your homework. (difficult)",
+      "answers": [
+        "difficulties"
+      ],
+      "difficulty": 2,
+      "tip": "any + 名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My mother is always busy _____ the clothes in the evening. (wash)",
+      "answers": [
+        "washing"
+      ],
+      "difficulty": 2,
+      "tip": "be busy doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The doctors were always busy operating on the _____ soldier in the field hospital during the war. (wound)",
+      "answers": [
+        "wounded"
+      ],
+      "difficulty": 2,
+      "tip": "受伤的士兵",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Liz is much _____ than her twin sister. (thin)",
+      "answers": [
+        "thinner"
+      ],
+      "difficulty": 2,
+      "tip": "much 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Please write down the _____ idea of this text. (mainly)",
+      "answers": [
+        "main"
+      ],
+      "difficulty": 2,
+      "tip": "主要的思想，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's our responsibility to save water and _____. (electrical)",
+      "answers": [
+        "electricity"
+      ],
+      "difficulty": 2,
+      "tip": "节约用水和电，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "English has more _____ who learn it as a second language than Chinese. (speak)",
+      "answers": [
+        "speakers"
+      ],
+      "difficulty": 2,
+      "tip": "说话者，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "English is a _____ language. It makes peoples in the world understand each other better than ever. (use)",
+      "answers": [
+        "useful"
+      ],
+      "difficulty": 2,
+      "tip": "有用的语言，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You have to recite words every day to keep your _____ active. (memorize)",
+      "answers": [
+        "memory"
+      ],
+      "difficulty": 2,
+      "tip": "保持记忆活跃，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Although he worked hardest, he got the _____ money of all. (little)",
+      "answers": [
+        "least"
+      ],
+      "difficulty": 2,
+      "tip": "之中最少，最高级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ should obey the traffic rule. (drive)",
+      "answers": [
+        "Drivers"
+      ],
+      "difficulty": 2,
+      "tip": "司机，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My mother is a hard-working _____. (business)",
+      "answers": [
+        "businesswoman"
+      ],
+      "difficulty": 2,
+      "tip": "母亲，女商人",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "About twenty _____ will come to visit our school this coming Saturday. (Australia)",
+      "answers": [
+        "Australians"
+      ],
+      "difficulty": 2,
+      "tip": "澳大利亚人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "WHO means World Health _____. (organize)",
+      "answers": [
+        "Organization"
+      ],
+      "difficulty": 2,
+      "tip": "世界卫生组织",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I felt _____ sorry for having missed such a wonderful football match. (truth)",
+      "answers": [
+        "truly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰形容词 sorry",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He apologized to Mike for the _____ from his birthday party. (absent)",
+      "answers": [
+        "absence"
+      ],
+      "difficulty": 2,
+      "tip": "缺席，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We should throw rubbish into litter bins so as not to _____ the city. (pollution)",
+      "answers": [
+        "pollute"
+      ],
+      "difficulty": 2,
+      "tip": "so as not to do，动词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Our language lab is on the _____ floor of the classroom building. (four)",
+      "answers": [
+        "fourth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 fourth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "\"Stop them! They are _____,\" an old man shouted. (thief)",
+      "answers": [
+        "thieves"
+      ],
+      "difficulty": 2,
+      "tip": "小偷，复数 thieves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "After a long _____, they got the solution to the problem. (discuss)",
+      "answers": [
+        "discussion"
+      ],
+      "difficulty": 2,
+      "tip": "讨论，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We hope our country will become more and more _____. (power)",
+      "answers": [
+        "powerful"
+      ],
+      "difficulty": 2,
+      "tip": "强大的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Paris is the capital of _____, isn't it? (French)",
+      "answers": [
+        "France"
+      ],
+      "difficulty": 2,
+      "tip": "法国，国家名",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The lady sold five _____ of bread to the little boy and wished him good luck. (loaf)",
+      "answers": [
+        "loaves"
+      ],
+      "difficulty": 2,
+      "tip": "面包片数，复数 loaves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Tom is better at _____ than anyone else in the class. (swim)",
+      "answers": [
+        "swimming"
+      ],
+      "difficulty": 2,
+      "tip": "be good at doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mary _____ playing the piano for two hours every day. (practice)",
+      "answers": [
+        "practises",
+        "practices"
+      ],
+      "difficulty": 2,
+      "tip": "一般现在时三单，practise 的第三人称",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Yao Ming is a famous _____ basketball player. (profession)",
+      "answers": [
+        "professional"
+      ],
+      "difficulty": 2,
+      "tip": "职业的篮球运动员",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My mother is very _____ though she is only forty. (forget)",
+      "answers": [
+        "forgetful"
+      ],
+      "difficulty": 2,
+      "tip": "健忘的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ does a lot of harm to others as well as the smoker himself. (smoke)",
+      "answers": [
+        "Smoking"
+      ],
+      "difficulty": 2,
+      "tip": "吸烟，动名词作主语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "American people usually have the _____ turkey at Christmas. (tradition)",
+      "answers": [
+        "traditional"
+      ],
+      "difficulty": 2,
+      "tip": "传统的火鸡，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ light suddenly went out. (electricity)",
+      "answers": [
+        "electric"
+      ],
+      "difficulty": 2,
+      "tip": "电灯，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Who can tell me the _____ of the Himalaya? (high)",
+      "answers": [
+        "height"
+      ],
+      "difficulty": 2,
+      "tip": "高度，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "When autumn comes, _____ fall off trees. The ground is always covered with them. (leaf)",
+      "answers": [
+        "leaves"
+      ],
+      "difficulty": 2,
+      "tip": "叶子，复数 leaves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "These old cans are kept for _____. (recycle)",
+      "answers": [
+        "recycling"
+      ],
+      "difficulty": 2,
+      "tip": "介词 for 后接动名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many _____ are waiting for the famous dancer at the airport. (report)",
+      "answers": [
+        "reporters"
+      ],
+      "difficulty": 2,
+      "tip": "记者，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mary's brother works as a _____ in the restaurant. (wait)",
+      "answers": [
+        "waiter"
+      ],
+      "difficulty": 2,
+      "tip": "服务员，职业名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The man saved the little girl from the fire and took her to _____. (safe)",
+      "answers": [
+        "safety"
+      ],
+      "difficulty": 2,
+      "tip": "到安全的地方，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "An American _____ said last week that there was enough water for life on Mars. (science)",
+      "answers": [
+        "scientist"
+      ],
+      "difficulty": 2,
+      "tip": "科学家，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The Forbidden City will be _____ in the following years. (build)",
+      "answers": [
+        "rebuilt"
+      ],
+      "difficulty": 2,
+      "tip": "重建，will be + 过去分词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Never be afraid of _____ face if you want to make progress in your spoken English. (lose)",
+      "answers": [
+        "losing"
+      ],
+      "difficulty": 2,
+      "tip": "介词后 doing，lose face 丢脸",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "John found his former friends were as _____ to him as before. (friend)",
+      "answers": [
+        "friendly"
+      ],
+      "difficulty": 2,
+      "tip": "as ... as 之间用形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "No one else can dance _____ than the girl in red. (beautiful)",
+      "answers": [
+        "more beautifully"
+      ],
+      "difficulty": 2,
+      "tip": "副词比较级，多音节",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Could you tell the _____ between the three sisters? (different)",
+      "answers": [
+        "difference"
+      ],
+      "difficulty": 2,
+      "tip": "差别，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Taxi _____ are developing very fast in modern cities. (serve)",
+      "answers": [
+        "services"
+      ],
+      "difficulty": 2,
+      "tip": "出租车服务，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Last night on my way home, I saw a bank _____ with my own eyes. (rob)",
+      "answers": [
+        "robbery"
+      ],
+      "difficulty": 2,
+      "tip": "抢劫，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You'd better not swim in the river. The water has been _____ polluted. (serious)",
+      "answers": [
+        "seriously"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 polluted",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I have received an _____ to her birthday party. (invite)",
+      "answers": [
+        "invitation"
+      ],
+      "difficulty": 2,
+      "tip": "邀请，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The more you practise, the more _____ you can speak English. (fluent)",
+      "answers": [
+        "fluently"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 speak，the more 比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The wind is blowing _____. It's the right time to fly kites. (gentle)",
+      "answers": [
+        "gently"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 blowing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We've to work out a _____ to the problem. (solve)",
+      "answers": [
+        "solution"
+      ],
+      "difficulty": 2,
+      "tip": "解决办法，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Chinese will be _____ used in the world from now on. (wide)",
+      "answers": [
+        "widely"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 used",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "A few friends of _____ will come to our dinner party tonight. (we)",
+      "answers": [
+        "ours"
+      ],
+      "difficulty": 2,
+      "tip": "a friend of ours 名词性物主代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The government will take action to improve the _____ in the poor areas. (educational)",
+      "answers": [
+        "education"
+      ],
+      "difficulty": 2,
+      "tip": "教育，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many people in China are not familiar with _____ customs. (west)",
+      "answers": [
+        "western"
+      ],
+      "difficulty": 2,
+      "tip": "西方的习俗，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The music sounded quite _____ while the dance was not beautiful. (wonder)",
+      "answers": [
+        "wonderful"
+      ],
+      "difficulty": 2,
+      "tip": "听起来精彩，系动词 + adj.",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "July is usually the _____ month in Shanghai. (hot)",
+      "answers": [
+        "hottest"
+      ],
+      "difficulty": 2,
+      "tip": "the + 最高级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The room is so dirty that a lot of _____ can be seen running here and there. (mouse)",
+      "answers": [
+        "mice"
+      ],
+      "difficulty": 2,
+      "tip": "老鼠，复数 mice",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Which do you want to do, go into business or become a _____? (fire)",
+      "answers": [
+        "fireman"
+      ],
+      "difficulty": 2,
+      "tip": "消防员",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I don't think it a good idea. Do you want to listen to my _____? (suggest)",
+      "answers": [
+        "suggestions",
+        "suggestion"
+      ],
+      "difficulty": 2,
+      "tip": "my 后接名词，建议",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What he said _____ us a lot. We wondered what had happened to him. (surprise)",
+      "answers": [
+        "surprised"
+      ],
+      "difficulty": 2,
+      "tip": "说话是过去，让我们惊讶，过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Nowadays _____ can be seen here and there. (foreign)",
+      "answers": [
+        "foreigners"
+      ],
+      "difficulty": 2,
+      "tip": "外国人，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "His grandparents have been _____ for over ten years, but he'll never forget the days with them together. (death)",
+      "answers": [
+        "dead"
+      ],
+      "difficulty": 2,
+      "tip": "have been dead 去世，持续状态",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The song was so _____ that she didn't notice the telephone ring. (enjoy)",
+      "answers": [
+        "enjoyable"
+      ],
+      "difficulty": 2,
+      "tip": "令人愉快的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "With the _____ of e-book technology, probably an e-book library will appear. (develop)",
+      "answers": [
+        "development"
+      ],
+      "difficulty": 2,
+      "tip": "发展，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I think the success will depend on your _____ not your money. (wise)",
+      "answers": [
+        "wisdom"
+      ],
+      "difficulty": 2,
+      "tip": "智慧，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They will have some _____ visits to other cities. (education)",
+      "answers": [
+        "educational"
+      ],
+      "difficulty": 2,
+      "tip": "有教育意义的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Everyone should take an _____ part in sports events. (activity)",
+      "answers": [
+        "active"
+      ],
+      "difficulty": 2,
+      "tip": "take an active part in 积极参加",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I have been to Nanjing once and this is my _____ time to see the Yangtze River there. (two)",
+      "answers": [
+        "second"
+      ],
+      "difficulty": 2,
+      "tip": "第二次，序数词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Maths is my _____ subject. (favour)",
+      "answers": [
+        "favourite",
+        "favorite"
+      ],
+      "difficulty": 2,
+      "tip": "最喜欢的科目，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "On the way I saw an old man _____ beside the road. (sit)",
+      "answers": [
+        "sitting"
+      ],
+      "difficulty": 2,
+      "tip": "see sb. doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He used to be a _____. (farm)",
+      "answers": [
+        "farmer"
+      ],
+      "difficulty": 2,
+      "tip": "农民，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "That's _____ for the girl to be late today. She is always the first to get to school. (usually)",
+      "answers": [
+        "unusual"
+      ],
+      "difficulty": 2,
+      "tip": "反常的，形容词加否定前缀",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How many women _____ are there in the restaurant? (cooker)",
+      "answers": [
+        "cooks"
+      ],
+      "difficulty": 2,
+      "tip": "厨师，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "As the _____ goes, \"No pains, no gains\". (say)",
+      "answers": [
+        "saying"
+      ],
+      "difficulty": 2,
+      "tip": "谚语，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Eating too many sweets is bad for _____. (tooth)",
+      "answers": [
+        "teeth"
+      ],
+      "difficulty": 2,
+      "tip": "牙齿，复数 teeth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "His aunt takes good _____ of him when his mother is away. (carefully)",
+      "answers": [
+        "care"
+      ],
+      "difficulty": 2,
+      "tip": "take care of 照顾",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My uncle is a travel agent. His job is to serve _____. (tour)",
+      "answers": [
+        "tourists"
+      ],
+      "difficulty": 2,
+      "tip": "游客，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Sorry, I can't lend my tape _____ to you. (record)",
+      "answers": [
+        "recorder"
+      ],
+      "difficulty": 2,
+      "tip": "录音机，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The street has been _____ by the workers. (wide)",
+      "answers": [
+        "widened"
+      ],
+      "difficulty": 2,
+      "tip": "被拓宽，现在完成时被动",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's rude to look _____ at a person. (straight)",
+      "answers": [
+        "straight"
+      ],
+      "difficulty": 2,
+      "tip": "look straight at 直视",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Busiest men find the _____ time. (much)",
+      "answers": [
+        "most"
+      ],
+      "difficulty": 2,
+      "tip": "the most time 最多的时间",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Few _____ could speak Chinese in the past. (English)",
+      "answers": [
+        "Englishmen"
+      ],
+      "difficulty": 2,
+      "tip": "英国人，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There is no short-cut to _____. (succeed)",
+      "answers": [
+        "success"
+      ],
+      "difficulty": 2,
+      "tip": "通往成功没有捷径，介词后接名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Computer is an amazing _____ our life? (invent)",
+      "answers": [
+        "invention"
+      ],
+      "difficulty": 2,
+      "tip": "发明，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many _____ come to Disneyland every day. (visit)",
+      "answers": [
+        "visitors"
+      ],
+      "difficulty": 2,
+      "tip": "游客，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ he arrived there on time. (final)",
+      "answers": [
+        "Finally"
+      ],
+      "difficulty": 2,
+      "tip": "终于，副词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The reporter went to the sea with several _____ to look for the lost boat. (fish)",
+      "answers": [
+        "fishermen"
+      ],
+      "difficulty": 2,
+      "tip": "渔民，复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She has gained much _____ because she keeps eating but never exercises. (weigh)",
+      "answers": [
+        "weight"
+      ],
+      "difficulty": 2,
+      "tip": "增重，名词；gain weight",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "She's busy writing a letter to a friend of _____ in her study. (she)",
+      "answers": [
+        "hers"
+      ],
+      "difficulty": 2,
+      "tip": "a friend of hers 名词性物主代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There are many places of _____ interest in Shanghai. (history)",
+      "answers": [
+        "historical"
+      ],
+      "difficulty": 2,
+      "tip": "历史名胜，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They _____ the woman into buying all the dresses in the shop. (foolish)",
+      "answers": [
+        "fooled"
+      ],
+      "difficulty": 2,
+      "tip": "fool sb. into doing，过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Our teacher told us that it was a _____ change. (chemistry)",
+      "answers": [
+        "chemical"
+      ],
+      "difficulty": 2,
+      "tip": "化学变化，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's important for a student to tell the _____ after he does something wrong. (true)",
+      "answers": [
+        "truth"
+      ],
+      "difficulty": 2,
+      "tip": "说实话，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The doll was the present from my auntie on my _____ birthday. (five)",
+      "answers": [
+        "fifth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 fifth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The sun gives us light and _____. (hot)",
+      "answers": [
+        "heat"
+      ],
+      "difficulty": 2,
+      "tip": "热量，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "School will be over in a few _____ time. (month)",
+      "answers": [
+        "months'"
+      ],
+      "difficulty": 2,
+      "tip": "a few months' time 几个月后",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I can't find my wallet. It has _____! (appear)",
+      "answers": [
+        "disappeared"
+      ],
+      "difficulty": 2,
+      "tip": "不见了，disappear",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "My grandfather keeps in good _____ though he's over eighty. (healthy)",
+      "answers": [
+        "health"
+      ],
+      "difficulty": 2,
+      "tip": "keep in good health 保持健康",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The Atlantic is the second _____ ocean in the world. (big)",
+      "answers": [
+        "biggest"
+      ],
+      "difficulty": 2,
+      "tip": "the second biggest 第二大",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mr. Marko is one of the _____ of that factory. (engine)",
+      "answers": [
+        "engineers"
+      ],
+      "difficulty": 2,
+      "tip": "one of the + 复数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's ten _____ walk from here. You needn't take a bus. (minute)",
+      "answers": [
+        "minutes'"
+      ],
+      "difficulty": 2,
+      "tip": "ten minutes' walk",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Many years ago this kind of TV set was very _____. (expense)",
+      "answers": [
+        "expensive"
+      ],
+      "difficulty": 2,
+      "tip": "很昂贵，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I have made up my mind to study hard, because our teacher always tells us that _____ is power. (know)",
+      "answers": [
+        "knowledge"
+      ],
+      "difficulty": 2,
+      "tip": "知识就是力量，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "No one knows whether Bin Laden is still _____ or not. (live)",
+      "answers": [
+        "alive"
+      ],
+      "difficulty": 2,
+      "tip": "还活着，作表语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The man in the prison is looking forward to having _____. (free)",
+      "answers": [
+        "freedom"
+      ],
+      "difficulty": 2,
+      "tip": "自由，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We travelled to a beautiful and quiet village. There we spent a _____ day. (pleased)",
+      "answers": [
+        "pleasant"
+      ],
+      "difficulty": 2,
+      "tip": "愉快的一天，形容词作定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mr Black is a singer _____ thirty. (age)",
+      "answers": [
+        "aged"
+      ],
+      "difficulty": 2,
+      "tip": "aged thirty 三十岁的",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "What is the _____ of the word? (mean)",
+      "answers": [
+        "meaning"
+      ],
+      "difficulty": 2,
+      "tip": "词义，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The little girl said _____ to the strange man. (soft)",
+      "answers": [
+        "softly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 said",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ hands is a kind of custom in some countries. (shake)",
+      "answers": [
+        "Shaking"
+      ],
+      "difficulty": 2,
+      "tip": "握手，动名词作主语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Young boys enjoy watching football _____ on TV. (match)",
+      "answers": [
+        "matches"
+      ],
+      "difficulty": 2,
+      "tip": "足球比赛，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jacky told us an _____ story that everybody laughed happily. (amusement)",
+      "answers": [
+        "amusing"
+      ],
+      "difficulty": 2,
+      "tip": "有趣的故事，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We were surprised at the news of his _____. (die)",
+      "answers": [
+        "death"
+      ],
+      "difficulty": 2,
+      "tip": "他的死讯，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Thanks for _____ me. I'll do my best. (choice)",
+      "answers": [
+        "choosing"
+      ],
+      "difficulty": 2,
+      "tip": "介词后 doing，动词 choose",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Jiang Wen is one of the most famous _____ in China. (act)",
+      "answers": [
+        "actors"
+      ],
+      "difficulty": 2,
+      "tip": "one of the + 复数名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Bob _____ a story to explain why he was late for school. (inventor)",
+      "answers": [
+        "invented"
+      ],
+      "difficulty": 2,
+      "tip": "编造故事，invent 过去时",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Of all the boys, John runs the most _____. (slow)",
+      "answers": [
+        "slowly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 runs",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "This iron ball is much _____ than that one. (heavy)",
+      "answers": [
+        "heavier"
+      ],
+      "difficulty": 2,
+      "tip": "much 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I'd like to have a talk with the _____ of this hotel. (manage)",
+      "answers": [
+        "manager"
+      ],
+      "difficulty": 2,
+      "tip": "经理，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's _____ cold tonight. (terrible)",
+      "answers": [
+        "terribly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰形容词 cold",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There are many _____ visiting the museum. (Japan)",
+      "answers": [
+        "Japanese"
+      ],
+      "difficulty": 2,
+      "tip": "日本人，单复数同形",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "On Christmas Eve, the _____ park is always full of children. (amuse)",
+      "answers": [
+        "amusement"
+      ],
+      "difficulty": 2,
+      "tip": "amusement park 游乐园",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Nanjing Road is _____ in the centre of Shanghai. (locate)",
+      "answers": [
+        "located"
+      ],
+      "difficulty": 2,
+      "tip": "be located in 位于",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's much _____ to swim with your friend than to swim alone. (safe)",
+      "answers": [
+        "safer"
+      ],
+      "difficulty": 2,
+      "tip": "much 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Take care! The vase can _____ be broken. (easy)",
+      "answers": [
+        "easily"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 be broken",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "There used to be a great _____ between the two families. (friend)",
+      "answers": [
+        "friendship"
+      ],
+      "difficulty": 2,
+      "tip": "友谊，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I'm afraid we cannot go fishing today. It's quite _____ outside. (wind)",
+      "answers": [
+        "windy"
+      ],
+      "difficulty": 2,
+      "tip": "有风的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The _____ is made of eggs and flour. (mix)",
+      "answers": [
+        "mixture"
+      ],
+      "difficulty": 2,
+      "tip": "混合物，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I'm poor at _____ and geography. (historical)",
+      "answers": [
+        "history"
+      ],
+      "difficulty": 2,
+      "tip": "历史，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It's _____ for the children to play with fire. (danger)",
+      "answers": [
+        "dangerous"
+      ],
+      "difficulty": 2,
+      "tip": "玩火很危险，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Shanghai has _____ at an amazing speed these years. (development)",
+      "answers": [
+        "developed"
+      ],
+      "difficulty": 2,
+      "tip": "现在完成时，develop 过去分词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Joe is one of my _____. (neighbourhood)",
+      "answers": [
+        "neighbours",
+        "neighbors"
+      ],
+      "difficulty": 2,
+      "tip": "邻居，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "We must train _____ every day in order to keep strong. (we)",
+      "answers": [
+        "ourselves"
+      ],
+      "difficulty": 2,
+      "tip": "训练自己，反身代词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Of all the Christmas cards, _____ is the nicest. (Rose)",
+      "answers": [
+        "Rose's"
+      ],
+      "difficulty": 2,
+      "tip": "名词所有格，Rose's 即 Rose 的卡片",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "I'm too tired to go a step _____. (far)",
+      "answers": [
+        "farther",
+        "further"
+      ],
+      "difficulty": 2,
+      "tip": "再走一步，远，比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "The river is twenty _____ deep. (foot)",
+      "answers": [
+        "feet"
+      ],
+      "difficulty": 2,
+      "tip": "二十英尺深，foot 的复数 feet",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Every month you can get three thousand yuan at _____. (little)",
+      "answers": [
+        "least"
+      ],
+      "difficulty": 2,
+      "tip": "at least 至少",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Let's cut this loaf of bread into _____. (half)",
+      "answers": [
+        "halves"
+      ],
+      "difficulty": 2,
+      "tip": "切成两半，复数 halves",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "His _____ sister is only one year older than he. (old)",
+      "answers": [
+        "elder"
+      ],
+      "difficulty": 2,
+      "tip": "姐姐，elder 用于兄弟姐妹长幼",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Li Ming is a friend of my _____. (cousin)",
+      "answers": [
+        "cousin's"
+      ],
+      "difficulty": 2,
+      "tip": "a friend of my cousin's 双重所有格",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "He _____ for our country in the battle and we will always remember him. (death)",
+      "answers": [
+        "died"
+      ],
+      "difficulty": 2,
+      "tip": "为国牺牲，一般过去时 die",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Boys are quite _____. (noise)",
+      "answers": [
+        "noisy"
+      ],
+      "difficulty": 2,
+      "tip": "吵闹的，形容词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You'd better take a taxi instead of _____ there. (walk)",
+      "answers": [
+        "walking"
+      ],
+      "difficulty": 2,
+      "tip": "instead of doing",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They are sitting in the room _____. (quiet)",
+      "answers": [
+        "quietly"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰 sitting",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Who knows what the word _____? (mean)",
+      "answers": [
+        "means"
+      ],
+      "difficulty": 2,
+      "tip": "what 后主语 word 三单",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Miss Li taught _____ English last term. (we)",
+      "answers": [
+        "us"
+      ],
+      "difficulty": 2,
+      "tip": "宾格，教我们",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Nobody will believe you since you are so _____. (honest)",
+      "answers": [
+        "dishonest"
+      ],
+      "difficulty": 2,
+      "tip": "因为不诚实没人信",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "You _____ got the first prize! (real)",
+      "answers": [
+        "really"
+      ],
+      "difficulty": 2,
+      "tip": "副词修饰谓语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Mr Smith spent his _____ birthday the other day. (forty)",
+      "answers": [
+        "fortieth"
+      ],
+      "difficulty": 2,
+      "tip": "序数词 fortieth",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "_____ cannot calculate as fast as computers. (human)",
+      "answers": [
+        "Humans"
+      ],
+      "difficulty": 2,
+      "tip": "人类，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Da Shan is from _____ but he can speak very good Chinese. (Canadian)",
+      "answers": [
+        "Canada"
+      ],
+      "difficulty": 2,
+      "tip": "来自加拿大，国家名",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "It was snowing _____ outside. (hard)",
+      "answers": [
+        "hard"
+      ],
+      "difficulty": 2,
+      "tip": "hard 作副词，意为猛烈地",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Air _____ makes us feel sick. (pollute)",
+      "answers": [
+        "pollution"
+      ],
+      "difficulty": 2,
+      "tip": "空气污染，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "Look! There are so many _____ here. Why do you take the small one? (toy)",
+      "answers": [
+        "toys"
+      ],
+      "difficulty": 2,
+      "tip": "玩具，名词复数",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "After hearing these words, his face turned even _____. (red)",
+      "answers": [
+        "redder"
+      ],
+      "difficulty": 2,
+      "tip": "even 修饰比较级",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "How many _____ lessons do you have every week? (physical)",
+      "answers": [
+        "physics"
+      ],
+      "difficulty": 2,
+      "tip": "物理课，名词",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They sent a few _____ letters to Japan last Friday. (busy)",
+      "answers": [
+        "business"
+      ],
+      "difficulty": 2,
+      "tip": "商务信函，名词作定语",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "text",
+      "q": "They were well _____ at a friend's house. (service)",
+      "answers": [
+        "served"
+      ],
+      "difficulty": 2,
+      "tip": "be well served 受到很好的接待",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语词形变化专项",
+      "language": "en-GB"
+    }
+  ]
+}
