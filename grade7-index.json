@@ -73,6 +73,18 @@
       "file": "grade7-zonghe.json",
       "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/grade7-zonghe.json",
       "sha256": "d2d861014ac56037864693519d777b9da70f5e015c3cd589f6c17e9b2d6200e0"
+    },
+    {
+      "name": "中考英语语法专项",
+      "subject": "英语",
+      "level": "初中",
+      "count": 156,
+      "author": "WorkBuddy",
+      "license": "CC BY 4.0",
+      "description": "根据中考英语语法真题图片整理的专项训练，覆盖形容词比较级最高级、现在完成时、情态动词、感叹句四大专项，单选题，逐题附解析。",
+      "file": "zhongkao-english-grammar.json",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/dcshai/tiku/refs/heads/master/zhongkao-english-grammar.json",
+      "sha256": "9eee52f015e99b83cc1d87871853c1f94b49c13e703864486bbf59cd8f99bd94"
     }
   ]
 }

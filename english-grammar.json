@@ -1,0 +1,2629 @@
+{
+  "name": "中考英语语法专项训练",
+  "version": 2,
+  "subject": "英语",
+  "level": "初中",
+  "author": "WorkBuddy",
+  "license": "CC BY 4.0",
+  "description": "根据中考英语语法真题图片整理的专项训练，覆盖形容词比较级最高级、现在完成时、情态动词、感叹句四大专项，单选题，逐题附解析。",
+  "items": [
+    {
+      "type": "single",
+      "q": "—Jack, how are you feeling today? —Much _____. But I don't think I can go to school tomorrow.",
+      "a": [
+        "warmer",
+        "happier",
+        "worse",
+        "better"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "much 修饰比较级；but 转折说明还是不能上学，所以是更糟 worse。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ exercises you take, _____ you will be.",
+      "a": [
+        "The more, the healthier",
+        "More, healthier",
+        "The more, healthier",
+        "More, the healthier"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "「the + 比较级, the + 比较级」表示「越……就越……」。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The song seems _____ these days. I could hear it everywhere when it came out. —That's true. We seldom hear it now.",
+      "a": [
+        "popular",
+        "more popular",
+        "less popular",
+        "the most popular"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "以前到处能听到，现在很少听，说明 popularity 下降，用 less popular。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "China is bigger than _____ in Asia.",
+      "a": [
+        "other country",
+        "the other country",
+        "any countries",
+        "any other country"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "同一范围内比较用 any other + 单数名词，排除自身。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Which is _____ away from us, Mars or the moon? —Mars.",
+      "a": [
+        "far",
+        "farther",
+        "fast",
+        "the farthest"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "两者比较用比较级；far 表距离的比较级是 farther。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "We're proud of the great changes in our country. We're sure she will develop even _____ tomorrow.",
+      "a": [
+        "quickly",
+        "less quickly",
+        "more quickly",
+        "the most quickly"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "even 修饰比较级；发展得更快用 more quickly。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—I think this hard work will pay off. —Of course. _____ he works, _____ he will be.",
+      "a": [
+        "Hardly; luckily",
+        "The hard; the lucky",
+        "The hardest; luckiest",
+        "The harder; the luckier"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "the + 比较级, the + 比较级；hard 的比较级 harder，lucky 的比较级 luckier。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "After reading the story a second time, Mary found it a bit _____.",
+      "a": [
+        "interesting",
+        "interested",
+        "more interesting",
+        "more interested"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "a bit 修饰比较级；形容物「有趣的」用 interesting，比较级 more interesting。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The pollution here couldn't be _____. There was a heavy smoke with terrible smell.",
+      "a": [
+        "bad",
+        "worse",
+        "worst",
+        "better"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "couldn't be worse 是固定表达，意为「再糟糕不过了」。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The _____ kids learn to be independent, the _____ it is for their future.",
+      "a": [
+        "early; good",
+        "earlier; good",
+        "early; better",
+        "earlier; better"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "the + 比较级, the + 比较级；越早学会独立，对未来越好。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Jane becomes much _____ than before. She can express herself in public now.",
+      "a": [
+        "brave",
+        "braver",
+        "lazy",
+        "lazier"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "than 前用比较级；能在公众面前表达说明更勇敢 braver。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—He was chosen to be a volunteer at the Olympic Games. —Great! No one speaks English _____ him in our school.",
+      "a": [
+        "as beautiful as",
+        "as badly as",
+        "worse than",
+        "better than"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "被选为志愿者说明英语最好，用 better than。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "New York is bigger than _____ in the USA.",
+      "a": [
+        "any city",
+        "any cities",
+        "any other city",
+        "any other cities"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "同一范围内比较，用 any other + 单数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The Amazon River is one of _____ in the world.",
+      "a": [
+        "the longest river",
+        "the longest rivers",
+        "longer rivers",
+        "longest river"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "one of + the + 最高级 + 复数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Linda does well in all her subjects, she is one of _____ in her class.",
+      "a": [
+        "the cleverest girls",
+        "the cleverest girl",
+        "the cleverer girls",
+        "cleverest girl"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "one of + the + 最高级 + 复数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "This is _____ movie I've ever seen. I almost fell asleep.",
+      "a": [
+        "boring",
+        "more boring",
+        "the most boring",
+        "bored"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "I've ever seen 表范围，用最高级；形容电影「无聊的」用 boring。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The Yangtze River is one of _____ rivers in the world.",
+      "a": [
+        "long",
+        "longer",
+        "the longest",
+        "the longer"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "one of + the + 最高级 + 复数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "After watching Ne Zha 2, I must say it is one of _____ movies I _____.",
+      "a": [
+        "the best; have watched",
+        "the best; watched",
+        "a best; have watched",
+        "a best; watched"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "one of the best + 复数名词；「我过的看过的」用现在完成时 have watched。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The graduation day was filled with laughter and joy. It became one of _____ memories of my life.",
+      "a": [
+        "sweeter",
+        "less sweet",
+        "the sweetest",
+        "the least sweet"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "one of + the + 最高级 + 复数名词；毕业日充满欢笑，是最甜的回忆。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The film is _____ one I have ever seen.",
+      "a": [
+        "good",
+        "well",
+        "better",
+        "the best"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "I have ever seen 表范围，用最高级 the best。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Mr. Green _____ China for five years.",
+      "a": [
+        "has been to",
+        "has gone to",
+        "has been in",
+        "has come to"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "for five years 表持续，用 has been in（待在某地）；has been to 表去过已回。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Hurry up! The movie _____ for ten minutes.",
+      "a": [
+        "has begun",
+        "began",
+        "has been on"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "for ten minutes 要与延续性动词连用，begin 是瞬间动词，换成 be on。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Lucy, where is Mr. Wang? —He _____ Beijing to attend a meeting.",
+      "a": [
+        "has gone to",
+        "has been to",
+        "has been in"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "人不在场、去了某地用 has gone to。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The book is worth reading. How long may I _____ it? —_____ a week.",
+      "a": [
+        "keep; For",
+        "borrow; For",
+        "lend; In"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "how long 与延续性动词 keep 连用；一段时间前用 for。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Would you like something to eat, Mr. Song? —No, thanks. I'm not hungry. I _____ some zongzi already.",
+      "a": [
+        "eat",
+        "ate",
+        "have eaten"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "already 是现在完成时标志，用 have eaten。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Alex _____ tea culture since he came to China in 2010.",
+      "a": [
+        "studies",
+        "studied",
+        "has studied",
+        "was studying"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 引导的时间状语从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Excuse me, may I use your dictionary? I _____ mine behind. —Sure. Here you are.",
+      "a": [
+        "leave",
+        "have left",
+        "will leave",
+        "was leaving"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "「把字典落下」对现在造成影响（现在没得用），用现在完成时 have left。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Since I was born, my family _____ in the same flat.",
+      "a": [
+        "live",
+        "will live",
+        "are living",
+        "have lived"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "since 引导从句，主句用现在完成时 have lived。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—I miss Bill very much as we haven't seen each other _____ two years. —Me, too. Whenever I see the photo, it reminds me _____ the happy days we spent together.",
+      "a": [
+        "in; with",
+        "for; of",
+        "on; in",
+        "from; for"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "for + 时间段；remind sb. of sth. 使某人想起某事。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—May I speak to Wang Hong? —Sorry, she is not at home. She _____ to Beijing.",
+      "a": [
+        "has been",
+        "has to go",
+        "has gone"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "人不在，去了北京用 has gone to。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Lucy, why don't you take your own umbrella? —Someone else _____ my umbrella by mistake. I can't find it now.",
+      "a": [
+        "has taken",
+        "takes",
+        "was taking"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "别人的动作造成现在找不到伞，用现在完成时 has taken。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Steve _____ three short stories since he joined the writing club last year.",
+      "a": [
+        "writes",
+        "wrote",
+        "has written",
+        "was writing"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 从句配现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—I'm sorry for being late. —Never mind. The movie _____ for only 5 minutes.",
+      "a": [
+        "has begun",
+        "has been on",
+        "have begun",
+        "began"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "for + 时间段用延续性表达 has been on。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—When did your uncle leave his hometown? —He _____ for nearly twenty years.",
+      "a": [
+        "has left",
+        "has been away",
+        "left",
+        "had been away"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "for 时间段要与延续性的 be away 连用，不能用瞬间动词 leave。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—As a foreigner, you speak Chinese so well. —Yeah, I _____ it for 10 years and I really love it.",
+      "a": [
+        "learn",
+        "will learn",
+        "have learned"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "for 10 years 表持续到现在，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Mary, is your father a teacher? —Yes, he is. He _____ English since he graduated from university.",
+      "a": [
+        "teaches",
+        "is teaching",
+        "has taught",
+        "will teach"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时 has taught。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Would you like a piece of beef, Alice? —No, thank you. I _____ two pancakes. I'm full up.",
+      "a": [
+        "have",
+        "have had",
+        "will have",
+        "am having"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "「已经吃过两个饼」对现在的影响是饱了，用现在完成时 have had。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Where is your cousin James? —He _____ the school library since two hours ago.",
+      "a": [
+        "has been to",
+        "has gone to",
+        "has been in"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 表持续待在图书馆，用 has been in。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Wow! There are thousands of old coins in your house. —My grandpa is a big fan of them. He _____ over 4,000 old coins and he is still doing it.",
+      "a": [
+        "will collect",
+        "was collecting",
+        "is collecting",
+        "has collected"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "「已经收集了4000多枚」且还在继续，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Cathy, the film Ne Zha 2 is very hot this year. I have watched it three times. —Me too. This is the best film I _____ this year.",
+      "a": [
+        "watch",
+        "have watched",
+        "watched",
+        "will watch"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "this year 表到现在为止的时间段，用现在完成时 have watched。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—This old book brings so many sweet memories. —Yes! I _____ it since my first time to school.",
+      "a": [
+        "have bought",
+        "had",
+        "have had",
+        "bought"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 表持续拥有，buy 是瞬间动词，换成延续性的 have had。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Lisa _____ to many places since she came to China.",
+      "a": [
+        "travels",
+        "traveled",
+        "will travel",
+        "has traveled"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Lucy _____ the book, and now she can discuss it with her classmates.",
+      "a": [
+        "reads",
+        "was reading",
+        "will read",
+        "has read"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "「已经读过」所以对现在（能讨论）有影响，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Mom, I _____ many old books till now, and I want to give them to the kids in poor areas. —That's a good idea! Tell me if you need help.",
+      "a": [
+        "collect",
+        "am collecting",
+        "will collect",
+        "have collected"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "till now 是现在完成时标志。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Mr. Smith _____ at the Natural History Museum for more than 10 years, so he knows a lot about insects.",
+      "a": [
+        "is working",
+        "was working",
+        "has worked"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "for + 时间段表持续到现在，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Sally _____ several lovely characters since she joined the Cartoon Club.",
+      "a": [
+        "creates",
+        "has created",
+        "will create",
+        "is creating"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My father and I _____ a lot of photos at the same place in the past ten years.",
+      "a": [
+        "take",
+        "took",
+        "have taken"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "in the past ten years 是现在完成时标志。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Lucy _____ for nearly three hours. She needs a rest now. —You're right. Let's go to talk with her.",
+      "a": [
+        "studies",
+        "has studied",
+        "is studying",
+        "was studying"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "for 时间段表持续，用现在完成时 has studied。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Where is Tom? He isn't in the office. —He _____ London for a meeting. He'll be back tomorrow.",
+      "a": [
+        "has been to",
+        "has gone to",
+        "was in"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "人不在、去了某地用 has gone to。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "How long have you _____ the book since you borrowed it?",
+      "a": [
+        "keep",
+        "borrowed",
+        "lent",
+        "kept"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "how long 与延续性动词连用；此处是现在完成时 have kept。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Mike _____ a lot about Chinese culture since he began to study in our school.",
+      "a": [
+        "learns",
+        "learned",
+        "has learned",
+        "will learn"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—I _____ some skills to deal with little babies since last year. —Good for you! I think you can be a great parent.",
+      "a": [
+        "learnt",
+        "am learning",
+        "have learnt",
+        "will learn"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since last year 配现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Several new pocket parks _____ in Qinhuai over the years. —Great! Let's take a walk there.",
+      "a": [
+        "open",
+        "opened",
+        "were open",
+        "have been open"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "over the years 是现在完成时标志；open 作形容词表状态。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Tom, would you like to visit the Summer Palace with me this Sunday? —Thanks for asking, but I _____ it many times already.",
+      "a": [
+        "am visiting",
+        "will visit",
+        "was visiting",
+        "have visited"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "many times already 是现在完成时标志。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Bob, I _____ a newly opened library beside my home recently. —That's wonderful! We can do some reading this weekend.",
+      "a": [
+        "was discovering",
+        "have discovered",
+        "will discover"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "recently 是现在完成时标志。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Where is Tom? —He _____ the library. He will be back in an hour.",
+      "a": [
+        "has been to",
+        "went to",
+        "has gone to",
+        "goes to"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "人不在、去了某地用 has gone to。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The ancient camphor tree (樟树) _____ proudly at Xujia Village in Fuzhou for over 100 years. —True! About 10,000 ancient trees across Fuzhou are protected now.",
+      "a": [
+        "has stood",
+        "is standing",
+        "will stand"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "for over 100 years 表持续到现在，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Do you know Lydia very well? —Yes, She and I _____ friends since we were very young.",
+      "a": [
+        "are",
+        "were",
+        "have been"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时 have been。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Mary won't meet her parents tonight, because they _____ for Beijing.",
+      "a": [
+        "are leaving",
+        "will leave",
+        "have left",
+        "leave"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "「已经动身去北京」对现在的影响是今晚见不到，用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Recently, traditional Chinese medicine is becoming more and more popular, and many health-improving drinks _____ to the market.",
+      "a": [
+        "will introduce",
+        "introduced",
+        "are introduced",
+        "have been introduced"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "「已经被引入市场」对现在有影响，用现在完成时的被动语态。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Neither Jim nor Tom _____ France before, but they know the country very well.",
+      "a": [
+        "has gone to",
+        "has been to",
+        "have gone to",
+        "have been to"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "neither...nor 就近原则，Tom 是单数用 has；been to 表去过。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Tony _____ many friends since he moved to this city.",
+      "a": [
+        "made",
+        "will make",
+        "is making",
+        "has made"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "My father _____ to Shanghai on business. He will be back in two weeks.",
+      "a": [
+        "has been",
+        "has gone",
+        "went",
+        "goes"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "人不在、去了上海用 has gone to。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "I _____ a lot of useful information about environmental protection since I joined the eco-club.",
+      "a": [
+        "learn",
+        "learned",
+        "have learned",
+        "will learn"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "since 从句，主句用现在完成时。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—May I speak to Jane? —Sorry, she is not at home. She _____ since last month.",
+      "a": [
+        "has been away",
+        "has gone",
+        "went",
+        "left"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "since last month 要与延续性状态 be away 连用。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "You _____ her if she _____ you to do so.",
+      "a": [
+        "had better not to call; doesn't allow",
+        "had better not call; won't allow",
+        "had better not to call; can't allow",
+        "had better not call; doesn't allow"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "had better not do（不加 to）；if 从句用一般现在时 doesn't allow。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "To keep us safe, we _____ play with knives or scissors.",
+      "a": [
+        "must",
+        "should",
+        "shouldn't",
+        "needn't"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "为了安全，不应该玩刀剪，用 shouldn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Must we clean our classroom now, Mrs. Read? —Oh no, you _____.",
+      "a": [
+        "mustn't",
+        "can't",
+        "won't",
+        "needn't"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "Must 提问的否定回答用 needn't（不必），不用 mustn't（禁止）。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "With the development of technology, people _____ take off their masks and their smartphones can still recognize who they are.",
+      "a": [
+        "shouldn't",
+        "mustn't",
+        "needn't",
+        "can't"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "手机仍能识别，说明「不必」摘口罩，用 needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "In Britain, cars _____ keep to the left according to the traffic rules.",
+      "a": [
+        "can",
+        "may",
+        "must",
+        "need"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "按交通规则「必须」靠左行驶，用 must。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Must I return the book _____? —No, you _____.",
+      "a": [
+        "in time; shouldn't",
+        "at a time; mustn't",
+        "on time; needn't",
+        "from time to time; needn't"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "按时还书用 on time；Must 提问否定回答用 needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Must I clean the classroom now? —No, you _____. You can do it after school.",
+      "a": [
+        "mustn't",
+        "needn't",
+        "can't",
+        "shouldn't"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "Must 提问的否定回答用 needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Bob, I'm not good at English. What should I do? —You had better _____ an English club to practice _____ English.",
+      "a": [
+        "to join; speaking",
+        "join; to speak",
+        "to join; to speak",
+        "join; speaking"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "had better do（不加 to）；practice doing。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "They are crazy about _____ DIY, so they had better _____ a course.",
+      "a": [
+        "doing; to take",
+        "to do; taking",
+        "to do; to take",
+        "doing; take"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "be crazy about doing；had better do。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "It's raining. You _____ out now.",
+      "a": [
+        "had better not go",
+        "had not better go",
+        "should go",
+        "didn't have better go"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "had better not do 是固定结构，意为「最好不要做」。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "It seems that it is going to rain. You'd better _____ the windows when you go out.",
+      "a": [
+        "close",
+        "to close",
+        "closed",
+        "closing"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "had better do，用动词原形。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Tom, you look tired. You had better _____ up late at night. —Yes, I _____ go to bed earlier. I'll make sure to get enough sleep tonight.",
+      "a": [
+        "not to stay; must",
+        "not staying; can",
+        "not stay; should",
+        "to not stay; need"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "had better not do；第二空 should 表建议。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "You'd better _____ out at night alone. It is dangerous.",
+      "a": [
+        "go",
+        "to go",
+        "not go",
+        "not to go"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "晚上独自外出危险，用 had better not go。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—We are free this evening. Shall we go out for a walk? —It's foggy. We'd better _____. Why _____ a film at home?",
+      "a": [
+        "not walk; not watch",
+        "not to walk; not to watch",
+        "not to walk; not watch",
+        "not walk; not to watch"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "had better not do；Why not do 提建议。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Mom often asks me to do chores, but never asks my brother. What should I do? —I think it's _____ to you. You'd better _____ angry and talk with your mom.",
+      "a": [
+        "kind; not to be",
+        "unfair; not to be",
+        "fair; not to be",
+        "unfair; not be"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "it's unfair to sb. 对某人不公平；had better not be。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Pansy got very sick yesterday afternoon. She'd better _____ to see the doctor.",
+      "a": [
+        "not go",
+        "not to go",
+        "go",
+        "to go"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "生病了最好去看医生，had better go。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Tina, I need your help. I have trouble _____ math. —Well, you'd better _____ to the teacher very carefully in class.",
+      "a": [
+        "learning; listen",
+        "learning; to listen",
+        "learn; listen",
+        "learn; to listen"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "have trouble doing；had better do。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The alarm went off. You'd better _____ up and go to school.",
+      "a": [
+        "got",
+        "get",
+        "to get",
+        "getting"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "had better do，用动词原形 get。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ I do housework _____ this Sunday? —No, you _____.",
+      "a": [
+        "Must; on; need",
+        "Can; on; mustn't",
+        "Must; /; needn't",
+        "Can; /; can"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Must 提问否定回答用 needn't；this Sunday 前不加介词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—With the new lock, you _____ search for keys in your bag any more. Just use your fingerprint (指纹). —That's really amazing.",
+      "a": [
+        "can't",
+        "mustn't",
+        "shouldn't",
+        "needn't"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "有了新锁，「不必」再找钥匙，用 needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The pilot _____ any help. He can manage it himself.",
+      "a": [
+        "doesn't need",
+        "needn't",
+        "didn't need",
+        "needs"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "此处 need 是实义动词，第三人称单数否定用 doesn't need。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Mr. White, must I hand in my homework now? —No, you _____. You can hand in it next Monday.",
+      "a": [
+        "mustn't",
+        "needn't",
+        "can't",
+        "must"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "Must 提问否定回答用 needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Mom, must I finish my homework today? —_____. It depends on yourself. You may do it tomorrow if you are tired.",
+      "a": [
+        "Yes, you may",
+        "Yes, you can",
+        "No, you needn't",
+        "No, you mustn't"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "根据后文「可以明天做」，回答是不必，用 No, you needn't。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Must he come to collect these materials himself? —No, he _____. He _____ ask someone else to do it for him.",
+      "a": [
+        "needn't; should",
+        "can't; may",
+        "needn't; may",
+        "shouldn't; can"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "Must 提问否定用 needn't；第二空 may 表许可。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ I be at the party by seven? —No, you _____, but don't be much later.",
+      "a": [
+        "Must; needn't",
+        "May; mustn't",
+        "Can; can't",
+        "Need; may not"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "Must 提问否定回答用 needn't；「不必但别太晚」。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ kind boy Mike is! He always helps his classmates with math.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "boy 是可数名词单数，kind 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—We are going to the Sanxingdui Ruins (三星堆遗迹). _____ we are! —Have a good time!",
+      "a": [
+        "What excited",
+        "How excited",
+        "How exciting"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "主语 we 指人「感到兴奋的」用 excited，How + 形容词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ good advice it is! I'm sure to make many friends at the party.",
+      "a": [
+        "How",
+        "What a",
+        "What"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "advice 是不可数名词，用 What + 形容词 + 不可数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ fresh air it is in Qingcheng Mountain! —Yes. Because there are a lot of trees.",
+      "a": [
+        "How",
+        "What",
+        "How a",
+        "What a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "air 不可数，用 What + 形容词 + 不可数名词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ amazing magic show I saw yesterday!",
+      "a": [
+        "How",
+        "What",
+        "What an",
+        "What a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "show 可数名词单数，amazing 元音音素开头，用 What an。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ fine weather! It's a good match for going on a picnic. —Exactly. I simply can't wait!",
+      "a": [
+        "How",
+        "What",
+        "How a",
+        "What a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "weather 不可数，用 What + 形容词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ helpful the speech is! It tells us to use the Internet safely.",
+      "a": [
+        "What",
+        "What a",
+        "How",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "空格后是形容词 helpful，用 How + 形容词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ amazing it is! The Shenzhou XVIII members raise fish for the first time in Tiangong space station.",
+      "a": [
+        "What",
+        "How",
+        "What an"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "空格后是形容词 amazing，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Li Lei won the first place. _____ good news it is! —Yes, we're all happy for him.",
+      "a": [
+        "How",
+        "What a",
+        "What"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What + 形容词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—It was sunny several minutes ago, but it's raining heavily now! —_____ difference a day makes!",
+      "a": [
+        "What",
+        "What a",
+        "How"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "difference 可数名词单数，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ wonderful experience our family had in the Mogao Caves! —I'm glad you had a good time.",
+      "a": [
+        "What",
+        "How",
+        "How a",
+        "What a"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "experience 这里指「一次经历」可数名词单数，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ meaningful day! We volunteered to clean up our city park.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "day 可数名词单数，meaningful 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Hi, guys! Our team won the first place in the table tennis match. —_____ exciting news it is! We are so happy about it.",
+      "a": [
+        "What",
+        "How",
+        "What an",
+        "How an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What + 形容词。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The C919, China's self-made large plane, is now in use. _____ exciting the news is!",
+      "a": [
+        "How",
+        "How an",
+        "What",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 exciting，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The pen can translate what you write down into English. —_____ interesting invention!",
+      "a": [
+        "What",
+        "What an",
+        "How",
+        "What a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "invention 可数名词单数，interesting 元音音素开头，用 What an。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "The cheers filled the air. _____ an exciting basketball game!",
+      "a": [
+        "What",
+        "Why",
+        "Who",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是 an + 形容词 + 名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ exciting news! They won the football match at last.",
+      "a": [
+        "What",
+        "How",
+        "What a",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ strong our country is! I'm so proud of her.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 strong，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ it was to see the main sights of the world in the World Park!",
+      "a": [
+        "How amazing day",
+        "How an amazing day",
+        "What amazing day",
+        "What an amazing day"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "空格后有 it was，中心词是可数名词单数 day，用 What an amazing day。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ beautiful Yiyang City is becoming! I'm sure the city will be better and better.",
+      "a": [
+        "How",
+        "What",
+        "What a"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 beautiful，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ exciting news! Our school team _____ the national robotics championship (全国机器人锦标赛) yesterday!",
+      "a": [
+        "What; won",
+        "How; has won",
+        "What an; wins",
+        "How a; will win"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "news 不可数用 What；yesterday 表过去用 won。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ great surprise to see Zheng Qinwen win the game! —Of course. I have never seen such an exciting game before.",
+      "a": [
+        "What a",
+        "How a",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "surprise 这里指「一件惊喜的事」可数名词单数，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—All of my classmates have passed the English test. —_____ exciting news it is!",
+      "a": [
+        "How",
+        "What",
+        "What an"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ useful advice you gave me! It helped me overcome the fear before exams.",
+      "a": [
+        "What",
+        "What a",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "advice 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—It is said that only about 200 people in China has the family name \"Yan\", meaning \"salt\". —Wow! _____ unusual last name it is!",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "name 可数名词单数，unusual 元音音素开头，用 What an。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ fine day it is today! —Yes, the sunshine is _____ beautiful that I'd like to go swimming in the sea.",
+      "a": [
+        "What a; such",
+        "How; such",
+        "How a; so",
+        "What a; so"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "day 可数名词单数用 What a；so + 形容词 + that。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ exciting news! We will have a sports meeting after the exam.",
+      "a": [
+        "What an",
+        "What",
+        "How a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ fresh idea these young people have! I've never heard about a more creative one.",
+      "a": [
+        "What",
+        "What a",
+        "How"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "idea 可数名词单数，fresh 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ beautiful poem Happy Rain On a Spring Night is! —So it is! Du Fu showed his care for farmers in the poem.",
+      "a": [
+        "What",
+        "What a",
+        "How"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "poem 可数名词单数，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ beautiful city Paris is!",
+      "a": [
+        "How",
+        "What",
+        "What a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "city 是可数名词单数，beautiful 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The boy is only 3 years old, but he can sing a lot of English songs. —_____ talented boy he is!",
+      "a": [
+        "How",
+        "How a",
+        "What a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "boy 可数名词单数，talented 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ good weather! Let's take a walk in the neighborhood.",
+      "a": [
+        "What",
+        "How a",
+        "How",
+        "What a"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "weather 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ great news you bring to us! Let's eat out to celebrate tonight.",
+      "a": [
+        "What a",
+        "What",
+        "How",
+        "How a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ great progress you have made in the past three years. Congratulations!",
+      "a": [
+        "What",
+        "What a",
+        "What an",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "progress 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ good weather it is today! Let's go fishing. —Good idea.",
+      "a": [
+        "What",
+        "What a",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "weather 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ lovely snowman! You are a born artist, Simon. —Thanks. I love playing with snow.",
+      "a": [
+        "How",
+        "How a",
+        "What",
+        "What a"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "snowman 可数名词单数，lovely 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ interesting the storybook is!",
+      "a": [
+        "What",
+        "What an",
+        "How",
+        "How an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "空格后是形容词 interesting，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Look! The children are playing on the playground. —_____ happy they are!",
+      "a": [
+        "What",
+        "What a",
+        "How",
+        "How a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "空格后是形容词 happy，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ useful the information you've provided is!",
+      "a": [
+        "What a",
+        "What",
+        "How",
+        "How a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "空格后是形容词 useful，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Robot Run Taxi is really fun in Wuhan. _____ interesting the driverless car is! I want to have a try.",
+      "a": [
+        "How",
+        "What a",
+        "What an",
+        "What"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 interesting，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ convenient it is to communicate with each other through WeChat!",
+      "a": [
+        "How",
+        "What a",
+        "What",
+        "How a"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 convenient，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ wonderful news! China's space station, Tiangong, is open for international cooperation.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ great progress you have made in your Chinese learning!",
+      "a": [
+        "How",
+        "How a",
+        "What",
+        "What a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "progress 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—It is said in a few years' time, the food you ordered will be sent to you by drones. —_____ fast China's science and technology are developing these days!",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是副词 fast，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ delicious the food is! —Thank you. Please help yourself.",
+      "a": [
+        "How",
+        "How a",
+        "What",
+        "What a"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 delicious，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ delicious food you cooked! —Thank you.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "How a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "food 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The Shenzhou-19 spaceship that carried three astronauts has come back to the earth successfully. —_____ brave the astronauts are!",
+      "a": [
+        "What",
+        "How",
+        "What a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "空格后是形容词 brave，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The government successfully stopped the illness from spreading. —_____ amazing!",
+      "a": [
+        "What",
+        "What an",
+        "How",
+        "What a"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "空格后是形容词 amazing，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—We are going to senior high school soon. —_____ exciting news!",
+      "a": [
+        "What",
+        "What an",
+        "How",
+        "How an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ fine day! Let's fly kites in the park after lunch.",
+      "a": [
+        "How",
+        "What a",
+        "What",
+        "How a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "day 可数名词单数，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—The scientists have created a robot fish that moves just like real ones. —_____ amazing the invention is!",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 amazing，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ unpleasant experience he had during the May Day holiday! —It was really unwise of him to have a tour during that time.",
+      "a": [
+        "What",
+        "How",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "experience 这里指「一次经历」可数名词单数，unpleasant 元音音素开头，用 What an。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ smart the UAV (无人机) is! I really want to have one.",
+      "a": [
+        "What",
+        "What a",
+        "What an",
+        "How"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "空格后是形容词 smart，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ beautiful the flowers in the garden are! —Yeah, they make the garden so charming.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "空格后是形容词 beautiful，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ exciting the football match was! Everyone cheered when our team scored the winning goal.",
+      "a": [
+        "What",
+        "How",
+        "What an",
+        "What a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "空格后是形容词 exciting，用 How。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—I was picked to take part in the school speech competition. —_____ good chance! You can show your talent to others.",
+      "a": [
+        "What a",
+        "What",
+        "How a",
+        "How"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "chance 可数名词单数，good 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ useful advice it is! I have an idea about how to spend my spare time meaningfully.",
+      "a": [
+        "What a",
+        "What an",
+        "What",
+        "How"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "advice 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ amazing picture! It was painted more than 900 years ago.",
+      "a": [
+        "What an",
+        "What",
+        "How",
+        "How an"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "picture 可数名词单数，amazing 元音音素开头，用 What an。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ sunny day! Let's go for a picnic. —Great idea!",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "day 可数名词单数，sunny 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "It's nice of you to invite me to your new house. _____ beautiful furniture you have!",
+      "a": [
+        "What a",
+        "How",
+        "How a",
+        "What"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "furniture 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "_____ lovely baby he is! Everyone likes him.",
+      "a": [
+        "How",
+        "What",
+        "How a",
+        "What a"
+      ],
+      "k": 3,
+      "difficulty": 3,
+      "tip": "baby 可数名词单数，lovely 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—We will learn to do some farm work during the coming summer vacation. —_____ meaningful experience it is! I can't wait.",
+      "a": [
+        "How",
+        "What",
+        "What a",
+        "What an"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "experience 这里指「一次经历」可数名词单数，meaningful 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—_____ good news! Thanks for telling me.",
+      "a": [
+        "How",
+        "What a",
+        "What"
+      ],
+      "k": 2,
+      "difficulty": 3,
+      "tip": "news 不可数名词，用 What。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Seeing green trees and clean water in Shamei village, the visitor shouts _____!",
+      "a": [
+        "what a lucky day",
+        "how beautiful the village is",
+        "how kind the villagers are"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "看到绿树清水，感叹村子漂亮，用 how beautiful the village is。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "Everything begins to grow in spring. _____ nice season!",
+      "a": [
+        "What",
+        "What a",
+        "How",
+        "How a"
+      ],
+      "k": 1,
+      "difficulty": 3,
+      "tip": "season 可数名词单数，nice 辅音音素开头，用 What a。",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    },
+    {
+      "type": "single",
+      "q": "—Tony always helps his parents with housework. —_____.",
+      "a": [
+        "What a good boy!",
+        "How lonely he is!",
+        "How beautiful his voice is!"
+      ],
+      "k": 0,
+      "difficulty": 3,
+      "tip": "帮助做家务是好孩子，用 What a good boy!",
+      "subject": "英语",
+      "level": "初中",
+      "bank": "中考英语语法专项",
+      "language": "en-GB"
+    }
+  ]
+}
